@@ -48,6 +48,13 @@ re-report them each time), treat **Nov 9** as the crawl floor (sitemap submitted
 crawls count as real), and report **exactly which real pages have been crawled and when**, **which have
 issues**, and **what to do** about each. The operator reads bare GSC as "a confusing mess" — the job is
 to filter it down to a current-pages answer, not to relay GSC's mixed all-known-pages view.
+🆕 **GA4 review folded into this sweep (Conv 063, operator):** each `[GOOGLE-SERVICES]` check now also covers
+the **GA4 side**, not just GSC — (a) the latest monthly GA4 **performance-report** email / property snapshot
+(site-wide numbers + top pages), and (b) the standing **bot-traffic accounting** (below). Report GA4
+alongside the GSC findings in the same current-pages answer. Full method + the launch baseline:
+`_cc/content-analytics.md` §"Site-wide GA4 reads". 🔴 **Standing bot caveat:** GA4 page-VIEW counts are
+inflated by non-human traffic (guide pages show ~100 views per unique user) — until bot traffic is accounted
+for (Conv-063 hopper item), lead with unique-USER counts, not views.
 💡 **Operating notes (Conv 059 — what works, employ EVERY check):**
 - **Request-indexing is reliably effective on this site** — the lever gets a page crawled + indexed in
   **~1 day** (proven Conv 44 → verified Conv 59, and Conv 59's own batch). When pages are stuck
@@ -218,6 +225,15 @@ stream, dark behind `WRITING_LIVE`).
 4. **Dossier→site path** — POST-REVIEW graduate step writes `fgw-26/src/content/posts/<slug>.md` from the
    dossier final copy (D3=A, manual at publish).
 5. **`LIBRARY_LIVE` flag** (`consts.ts`) — dark build, single flip; launch-time GSC pass.
+
+🏗️ **Build progress (Conv 063):** steps 1–2 done — `posts` collection + schema + the `LIBRARY_LIVE` flag
+(dark) built; `/posts/[slug].astro` per-post page built + **render-verified** (`guides-launch` seeded from
+its dossier → `/posts/guides-launch/` returns 200, self-canonical, `noindex` under the dark gate, syndication
+pointer + `/guides/` CTA render). **Remaining:** step 3 `/library/` faceted index, step 4 the POST-REVIEW
+graduate-step wiring.
+🔴 **Launch gate (Conv 063):** a graduated post carries NEW on-site `title`/`description` copy (the social
+post itself had none) — before the `LIBRARY_LIVE` flip the operator VOICE-reviews each + em-dash-surfaces
+them. `guides-launch`'s title/description are currently **PROVISIONAL** (CC-drafted, kept em-dash-free).
 
 ### [CONTENT-ANALYTICS] · added Conv 058 · standing content-outcomes monitor (posts + articles/guides)
 🔁 **Standing cadence — the GSC sweep (`[GOOGLE-SERVICES]`; next Conv 68) is the batch moment; captures are
@@ -480,6 +496,17 @@ _None._
 
 ## ✅ Completed (tags — full records in commits / `DECISIONS.md` / `docs/convs/`)
 
+- **Conv 063:** **GA4 bot-traffic exclusion + POSSE build steps 1–2.** Diagnosed the first post-launch GA4
+  performance report (Nov 5 – Dec 2): headline %s a near-zero-baseline artifact; page-VIEW counts polluted
+  (~850 of 1,303 views from a few client-IDs) while Active Users (178) + Engaged sessions are sound.
+  Fingerprinted the pollution (GA4 City dim) to the operator's own **Hamilton** traffic; **built + activated**
+  a GA4 internal-traffic exclusion (IPv4 `home-IPv4/32` + IPv6 `/64`) — future data clean, non-retroactive
+  — and folded a standing GA4 review into the `[GOOGLE-SERVICES]` sweep (`DEC-063-1`). **POSSE
+  `[CONTENT-LIBRARY]` build (steps 1–2):** `posts` collection + schema + `LIBRARY_LIVE` dark flag;
+  `/posts/[slug].astro` per-post page (self-canonical, noindex by channel + dark gate, syndication pointer,
+  `links_out`-gated); relations as loose slug strings, not `reference()` (`DEC-063-3`); seeded + **render-verified**
+  `guides-launch`. Migrated deprecated `z.string().url()`→`z.url()`. `👉👉👉` anchor-drop watch (`DEC-063-2`,
+  carried). `fgw-26-docs` `b8028dc` + `fgw-26` `ce1409e` (+ this close).
 - **Conv 062:** **Content-pipeline wiring + POSSE design + 3 live site fixes.** Wired `/r-post`+`/r-content`
   to the pipeline model (`DEC-062-1`: full frontmatter at creation, `stats:` filled at publish, single-source
   backlog) and made the guide/article dossier born at `/r-content` (`DEC-062-2`, Option A). Designed the

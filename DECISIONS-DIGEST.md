@@ -2,9 +2,29 @@
 
 🔴 **Generated — do not edit.** A deterministic projection of `DECISIONS.md`: each entry's heading + its `Decision:` gist (tombstones = heading only). Regenerate with `.claude/scripts/gen-decisions-digest.sh`; `/r-end` refreshes it when `DECISIONS.md` changed. Load THIS file to scan for precedent, then open the cited `DEC-NNN-N` in `DECISIONS.md` for the full Decision/Rationale/Consequences.
 
-_As of 2026-11-27._
+_As of 2026-12-03._
 
 ---
+
+### DEC-063-3 — POSSE `posts` relations are loose slug strings, not Astro `reference()`
+
+In the new `posts` collection schema (`fgw-26 src/content.config.ts`), `related_article` and
+`related_posts` are loose slug **strings** (resolved in `getStaticPaths`), not Astro `reference()`s; `pillar`
+is likewise a loose optional string, not the guides `PILLARS` enum.
+
+### DEC-063-2 — `👉👉👉` anchor-drop: watch for recurrence, don't change the hook
+
+After I dropped the `👉👉👉` anchor on a casual, turn-ending options question (a real miss), the
+operator chose to **watch for recurrence rather than change `check-ab-options.sh`**. A conservative fix is
+pre-analyzed (trailing-line detector: final line ends with `?` + unquoted `or` fork + no anchor anywhere →
+nudge) and held, ready if it recurs.
+
+### DEC-063-1 — GA4 hygiene: exclude the operator's own traffic + fold a GA4 review into the GSC sweep
+
+The operator's own home traffic (**Hamilton** — IPv4 `home-IPv4/32` + IPv6
+`home-IPv6/64`) is excluded from GA4 via an **activated** internal-traffic data filter; and a
+standing **GA4 review** (the monthly performance report + a bot/IP recheck) is **folded into the
+`[GOOGLE-SERVICES]` sweep**.
 
 ### DEC-062-5 — `check-promises` Trigger 2 stays bare-match; backtick tolerance tried and rejected
 

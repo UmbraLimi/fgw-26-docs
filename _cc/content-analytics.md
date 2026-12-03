@@ -66,6 +66,78 @@ one-line read, stop tracking.
 it arrives, active or settled. That's the signal that matters; re-open a settled piece only on a notable
 event. The horizon governs only the likes/impressions proxy.
 
+## Site-wide GA4 reads (the monthly GA "performance report" email)
+GA4 emails a monthly **property performance report** to the operator's GA account (property 271677611). It's
+a **site-wide** snapshot, not per-piece — reviewed as part of the `[GOOGLE-SERVICES]` cadence (folded in
+Conv 063, operator).
+
+### 🟢 Launch baseline — Nov 5 – Dec 2, 2026 (first post-launch report)
+First GA4 performance report after the Conv-057 guides launch. The headline period-over-period %s are a
+**near-zero-baseline artifact** — the prior 28-day window was essentially dead (back-computes to ~5 active
+users / ~20 events), so the "↑3,320%" etc. are **not** real growth. Read these as the **Phase-2 launch
+baseline**:
+- Active Users **171** · New Users **169** · Avg engagement **1m 5s** · Events **2,197** (Nov 5 – Dec 2).
+- Top pages (Views / Users / Bounce): Home **253 / 107 / 80.9%**; Guides hub **~268 total** (split across the
+  Conv-59 title rename: "Writing" 211/3 + "Guides" 57/7); Deciding guide **211 / 2 / 22.2%**; Trust guide
+  **136 / 3 / 28.6%**; Steering guide **128 / 2 / 23.8%**; Testimonials **112 / 8 / 21.6%**.
+- First *real* period-over-period read is the next report (Dec→Jan).
+
+### 🔴 Bot-traffic caveat — the page-VIEW counts are not trustworthy yet
+The content pages show a wildly off **views-to-users ratio** (211 views / 2 users; 128 / 2; 136 / 3) while the
+homepage reads normal (253 / 107). That shape = bot/crawler or repeat non-human traffic inflating **views**.
+**Until bot traffic is accounted for, treat GA4 page-VIEW counts (esp. on guide/writing pages) as unreliable;
+unique-user counts are the safer read.** Accounting/removal is standing work — `[GOOGLE-SERVICES]` sweep +
+the Conv-063 hopper item. (Investigation ran Conv 063 — findings below.)
+
+**Conv-063 GA4 investigation (Chrome, operator session) — confirmed + localized (window Nov 5 – Dec 2):**
+- **Source:** of **303 sessions, 292 (96.4%) are `(direct)/(none)`**; real referral traffic is near-zero
+  (t.co/X = 1 session, **zero** LinkedIn). Overall engagement rate **33%** (a normal site is ~55–70%).
+- **The inflation is concentrated on specific content URLs**, each from **1–3 persistent client-IDs**
+  generating 100–260 views with multi-minute "engagement" — not human:
+
+  | Page | Views | Users | views/user | avg engagement |
+  |---|---|---|---|---|
+  | `/guides/build-it-yourself-or-bring-someone-in/` | 219 | 2 | 109.5 | 6m 29s |
+  | `/guides/` | 259 | 10 | 25.9 | 2m 23s |
+  | `/guides/steer-ai-to-build-what-you-mean/` | 144 | 2 | 72.0 | 13m 18s |
+  | `/guides/is-your-ai-built-software-sound/` | 136 | 3 | 45.3 | 7m 42s |
+  | `/testimonials` **(no trailing slash)** | 101 | 1 | 101.0 | **47m 35s** |
+  | `/writing/` | 18 | 1 | 18.0 | 1m 31s |
+
+- **Human-shaped pages read normally** by contrast: `/` **259 views / 113 users** / 2.3 per user / 11s;
+  `/contact/` 19/11; `/work/` 17/13; `/testimonials/` (slash) 16/8.
+- **Read:** raw **Views are badly inflated** — of **1,303 total views / 178 users**, ~850 views come from
+  ~19 client-IDs on content URLs. **Active Users (178) and Engaged sessions are the trustworthy metrics** and
+  already tell the real story (~100–180 humans, homepage-led). The email's headline "171 Active Users" is
+  actually fine; it's the per-page VIEW counts that are junk.
+- **Lead:** the bot magnet is `/testimonials` **without** the trailing slash — the canonical page is
+  `/testimonials/`. Whatever hits it is following the **non-slashed internal hrefs** (`[SITE-TRAILING-SLASH-LINKS]`),
+  i.e. an automated agent crawling raw links, not a browser landing on canonical URLs.
+- **Fingerprint (Conv 063, City secondary dimension) — one city dominates:** nearly all inflated views trace
+  to **Hamilton** — `/guides/` 251 views/2 users/11m58s · `/guides/build-it-yourself…/` 218/1/12m59s ·
+  `/guides/steer…/` 143/1/26m37s · `/guides/is-your-ai…/` 135/2/11m33s · `/testimonials` (no slash)
+  101/1/47m35s · `/` 158/5/4m01s. The 1–2-users-per-page + 10–47-minute signature = **a local person with
+  pages open a long time, NOT a distributed/datacenter bot.** Working hypothesis: **self-inflicted —
+  operator's own browsing / dev-preview / tabs left open** while building+reviewing these exact guide pages
+  over recent convs. ⬜ **Pending operator confirmation that Hamilton = their location.** (Separate minor
+  population: `/` from city `(not set)` = 35 views / **37 users** / 0s — privacy-stripped real visitors or
+  light distributed noise, not the view-inflation driver.)
+- **Removal lever implied (if Hamilton = operator):** GA4 **internal-traffic filter by IP** (Admin → Data
+  Streams → Configure tag → Define internal traffic; then Admin → Data filters → Internal Traffic → Active)
+  — the clean GA-blessed exclusion. ⚠️ Active data filters drop data irreversibly + non-retroactively; set up
+  deliberately. Dynamic home IP makes it fragile (may need the IP range or periodic update).
+- **✅ Set up Conv 063 (operator confirmed Hamilton = theirs):** created GA4 internal-traffic rule **"Operator
+  home (Hamilton) — Conv 063"** (traffic_type=internal) on the `frasergorrie.com` web stream, matching
+  **IPv4 `home-IPv4/32`** (exact) + **IPv6 `home-IPv6/64`** (home prefix, survives suffix
+  rotation; not broadened on IPv4 to avoid excluding other Hamilton visitors). The **Internal Traffic data
+  filter** (Operation: Exclude `traffic_type=internal`) was **activated Conv 063** (operator go-ahead) — state
+  now **Active**, so the operator's traffic is excluded from **all future** data. Non-retroactive: the polluted
+  Nov 5 – Dec 2 history (and everything before activation) stays polluted — read those via Active Users /
+  Engaged sessions, not Views.
+- 🔴 **Standing maintenance:** home IP is assumed **dynamic** → re-verify `home-IPv4` at each
+  `[GOOGLE-SERVICES]` sweep; if it moved, update the rule (the IPv6 `/64` is more stable). Past/polluted
+  windows stay polluted — read them via Active Users / Engaged sessions, not Views.
+
 ## Rollup — published pieces
 
 | Piece | Type | Published | Likes | Clicks | Qualitative / read |

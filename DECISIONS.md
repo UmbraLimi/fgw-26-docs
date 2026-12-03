@@ -8,6 +8,48 @@ open the cited entry here. Full format: `reference/CONV-FORMAT.md`.
 
 ---
 
+## Conv 063
+
+### DEC-063-3 — POSSE `posts` relations are loose slug strings, not Astro `reference()`
+**Decision:** In the new `posts` collection schema (`fgw-26 src/content.config.ts`), `related_article` and
+`related_posts` are loose slug **strings** (resolved in `getStaticPaths`), not Astro `reference()`s; `pillar`
+is likewise a loose optional string, not the guides `PILLARS` enum.
+**Rationale:** Follows the existing `PILLARS`-over-`reference()` precedent in the same file — a post may point
+at a guide/article not yet authored, and a `reference()` to a missing target breaks the build. Strings keep a
+draft/dark build safe; the `/posts/[slug].astro` resolver yields no link rather than erroring. Alternative
+that lost: Astro `reference()` (build-time validation, but brittle on not-yet-authored targets).
+**Consequences:** No build-time check that a related slug exists (an unresolved slug silently renders no
+link). `posts` collection + `/posts/[slug].astro` built this conv; `guides-launch` seeded + render-verified.
+
+### DEC-063-2 — `👉👉👉` anchor-drop: watch for recurrence, don't change the hook
+**Decision:** After I dropped the `👉👉👉` anchor on a casual, turn-ending options question (a real miss), the
+operator chose to **watch for recurrence rather than change `check-ab-options.sh`**. A conservative fix is
+pre-analyzed (trailing-line detector: final line ends with `?` + unquoted `or` fork + no anchor anywhere →
+nudge) and held, ready if it recurs.
+**Rationale:** The hook is anchor-gated — it exits when no `👉👉👉` appears — so it structurally cannot catch a
+missing-anchor options question (`fps-docs` is a port with the same gap). The root fault was mine: I gated the
+anchor on *stakes* instead of the rule's real trigger (any answer-expecting line that ends the turn). A
+detector risks reintroducing false-fires (this hook has been rolled back 3× for that), so the behavioral
+correction comes first. Alternative that lost: add the detector now (false-fire risk outweighs one trivial miss).
+**Consequences:** WATCH item **carried** on the hopper (resurfaces at `/r-start`); no hook change. If it
+recurs, apply the pre-analyzed detector.
+
+### DEC-063-1 — GA4 hygiene: exclude the operator's own traffic + fold a GA4 review into the GSC sweep
+**Decision:** The operator's own home traffic (**Hamilton** — IPv4 `home-IPv4/32` + IPv6
+`home-IPv6/64`) is excluded from GA4 via an **activated** internal-traffic data filter; and a
+standing **GA4 review** (the monthly performance report + a bot/IP recheck) is **folded into the
+`[GOOGLE-SERVICES]` sweep**.
+**Rationale:** The first post-launch GA4 report's page-VIEW counts were badly inflated — ~850 of 1,303 views
+(Nov 5 – Dec 2) came from a few client-IDs fingerprinted (GA4 City dimension) to the operator's own Hamilton
+traffic (1–3 users/page, 10–47-minute sessions). GA4 auto-excludes only *known* bots, and its ingestion data
+filters cover only internal/developer traffic, so an IP filter on the operator's own machine is the clean,
+GA-blessed lever. Alternatives that lost: reporting-only on Active Users/Engaged sessions (leaves Views junk);
+a site-code bot guard (needed only for an outside crawler — it wasn't one).
+**Consequences:** Future GA4 data is clean of operator traffic; **non-retroactive** — Nov 5 – Dec 2 and all
+pre-activation windows stay polluted (read them via Active Users / Engaged sessions, not Views). Home IP
+assumed **dynamic** → re-verify at each `[GOOGLE-SERVICES]` sweep (the IPv6 `/64` is more stable). An active
+data filter is irreversible for the data it drops. Full detail in `_cc/content-analytics.md`.
+
 ## Conv 062
 
 ### DEC-062-5 — `check-promises` Trigger 2 stays bare-match; backtick tolerance tried and rejected
