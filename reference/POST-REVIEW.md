@@ -76,6 +76,12 @@ and its entry in the `/library/` faceted index — so even a linkless post is fi
 (D3=A):** CC writes it by hand at publish **and re-syncs it on any later edit to the published copy** (fall
 back to a sync tool only if drift bites). The `posts` collection schema lives in `fgw-26 src/content.config.ts`.
 
+🔴 **Exception — a pinned CHANNEL-ANCHOR post is NOT graduated (Conv 064, operator).** A "starting" post
+that marks the (re)launch of a channel **and** sits **pinned** at the top of it (e.g. the buyer-facing X
+pinned post, Conv 038) serves a different purpose than a normal post — it is a channel anchor, not library
+content. **Do not create a site file for it; it stays out of `/library`.** This is about the *pinned-starter*
+role, not the channel: ordinary posts on the same channel (e.g. `x-judgement-throughline`) graduate normally.
+
 **Map the dossier → site frontmatter:**
 - `channel:` — **lowercase** the dossier channel to the enum value (`LinkedIn` → `linkedin`, `X` → `x`).
 - `pillar:` — copy as-is (a loose string, e.g. `launch (cross-pillar)` — NOT the guides pillar enum).
