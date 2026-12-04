@@ -241,11 +241,18 @@ stream, dark behind `WRITING_LIVE`).
   footer = Guides + Library (Writing retired); `/guides`↔`/library` cross-linked; the `/writing` **hub**
   retired (per-article `/writing/<slug>/` URLs kept), back-link + JSON-LD section + "Latest writing" link
   re-pointed to `/library`; `/guides` eyebrow "Writing"→"Guides" (the one prod-visible change). (DEC at close.)
-🔴 **Remaining = the LAUNCH, not the build:** VOICE-review the provisional on-site copy (below), then flip
-`LIBRARY_LIVE` with a GSC/sitemap pass — gated on the sequencing notes in the hopper.
-🔴 **Launch gate (Conv 063):** a graduated post carries NEW on-site `title`/`description` copy (the social
-post itself had none) — before the `LIBRARY_LIVE` flip the operator VOICE-reviews each + em-dash-surfaces
-them. `guides-launch`'s title/description are currently **PROVISIONAL** (CC-drafted, kept em-dash-free).
+🔴 **Remaining = the LAUNCH, not the build.** The `LIBRARY_LIVE` flip (with a GSC/sitemap pass) is gated on:
+🔴 **(1) Pre-flip VOICE + em-dash review of ALL provisional on-site copy** (CC-drafted, kept em-dash-free —
+operator rules each; promoted from the Conv-064 hopper):
+- (a) `/library/` hero **H1** ("Everything in one place") + **lede** + meta **`description`**;
+- (b) the two **cross-link** strings — `/library`: "New here? Start with the cornerstone guides."; `/guides`:
+  "Browse the full library";
+- (c) each **graduated post's** new on-site `title`/`description` — `guides-launch` (LinkedIn) +
+  `x-judgement-throughline` (X). The post **bodies** are vetted social copy and stand; only the on-site
+  title/description are new.
+🔴 **(2) Launch sequencing — `LIBRARY_LIVE` flips with or BEFORE `WRITING_LIVE`** (model A): live articles
+back-link to `/library` + carry a `/library` JSON-LD section, so flipping `WRITING_LIVE` first would point
+live pages at a dark library. Never flip `WRITING_LIVE` ahead of `LIBRARY_LIVE`.
 
 ### [CONTENT-ANALYTICS] · added Conv 058 · standing content-outcomes monitor (posts + articles/guides)
 🔁 **Standing cadence — the GSC sweep (`[GOOGLE-SERVICES]`; next Conv 68) is the batch moment; captures are
