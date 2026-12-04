@@ -48,8 +48,8 @@ rules**. "Checked, clean" is a valid outcome — stated, never silently skipped,
 
 **Gate**
 10. **Approval gate** `[all]` 🔴 — post copy goes live **only after the operator approves it**
-    (`DEC-024-1` / `DEC-037-6`): CC drafts → operator approves → publish. On publish, graduate the dossier
-    (below).
+    (`DEC-024-1` / `DEC-037-6`): CC drafts → operator approves → publish. On publish, graduate **both**
+    the dossier **and** the site content file (below).
 
 ## Graduate the post file
 The post file `docs/content/posts/<slug>.md` already exists (created at draft-time, `POST-CREATE.md` step 4).
@@ -67,3 +67,32 @@ the content-analytics horizon self-running (operator-ruled Conv 059). Add a `⬜
 content-analytics sweep executes each due marker at the nearest GSC batch on/after its date, then settles the
 post. The rest of **Outcomes** (the analytics numbers) is filled at that read — method + capture set +
 tracking horizon in `_cc/content-analytics.md`; board row `[CONTENT-ANALYTICS]`.
+
+## Graduate to the site content file (POSSE)
+🔴 **The library lives on the SITE** (`[CONTENT-LIBRARY]`, decision **D3=A**, Conv 062/064). At publish,
+after the dossier is graduated (above), **also create — or, on a later edit, re-sync — the site content
+file** `fgw-26/src/content/posts/<slug>.md`. It is the canonical on-site home for the post (`/posts/<slug>/`)
+and its entry in the `/library/` faceted index — so even a linkless post is findable. **Manual by design
+(D3=A):** CC writes it by hand at publish **and re-syncs it on any later edit to the published copy** (fall
+back to a sync tool only if drift bites). The `posts` collection schema lives in `fgw-26 src/content.config.ts`.
+
+**Map the dossier → site frontmatter:**
+- `channel:` — **lowercase** the dossier channel to the enum value (`LinkedIn` → `linkedin`, `X` → `x`).
+- `pillar:` — copy as-is (a loose string, e.g. `launch (cross-pillar)` — NOT the guides pillar enum).
+- `pubDate:` — the dossier's `published:` date.
+- `post_url:` — the live permalink (same as the dossier).
+- `links_out:` — `false` unless this post opts into the on-page **Related** block; only then set
+  `related_article` / `related_posts` (loose slug strings, build-safe if unresolved).
+- `draft: false` (it is published).
+- 🔴 `title:` / `description:` — **NEW on-site copy the social post never had.** CC drafts them, **kept
+  em-dash-free**, and marks them **PROVISIONAL**: they need the operator's **VOICE review + em-dash ruling
+  before the `LIBRARY_LIVE` flip** (the library-launch gate). Put a provenance comment at the top of the file
+  noting the graduation source + the provisional title/description.
+
+**Body** = the approved **Final copy** verbatim (the vetted social copy stands), with its CTA rendered as a
+real markdown link (e.g. `→ [Read the three guides](/guides/)`).
+
+🔴 **Indexing is automatic** (no field to set): `/posts/[slug].astro` makes **X** posts `noindex` + **LinkedIn**
+indexed, and **everything `noindex` while `LIBRARY_LIVE` is dark** (D4). 🔴 **Launch sequencing:** never flip
+`LIBRARY_LIVE` until every graduated post's provisional `title`/`description` has passed VOICE review;
+launch-time GSC submit + sitemap pass applies (`[GOOGLE-SERVICES]` / `/r-submit-page-to-gsc`).

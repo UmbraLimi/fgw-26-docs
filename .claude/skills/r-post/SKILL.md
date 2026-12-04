@@ -69,4 +69,6 @@ recommended next action.
 - **Not a lifecycle skill.** Never commits, pushes, or touches the conv marker — it only scaffolds a post
   and its checklist. Commit via `/r-commit` / `/r-end`.
 - **The board row is the post's dossier.** At publish it **graduates** to `docs/content/posts/<slug>.md`
-  (`POST-REVIEW.md` final gate) and the board row retires — the post analog of `/r-content`'s dossier.
+  (`POST-REVIEW.md` final gate) **and to the site content file `fgw-26/src/content/posts/<slug>.md`** (POSSE,
+  D3=A — the `/posts/<slug>/` page + `/library/` entry), and the board row retires — the post analog of
+  `/r-content`'s dossier.

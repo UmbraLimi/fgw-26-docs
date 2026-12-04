@@ -226,11 +226,23 @@ stream, dark behind `WRITING_LIVE`).
    dossier final copy (D3=A, manual at publish).
 5. **`LIBRARY_LIVE` flag** (`consts.ts`) — dark build, single flip; launch-time GSC pass.
 
-🏗️ **Build progress (Conv 063):** steps 1–2 done — `posts` collection + schema + the `LIBRARY_LIVE` flag
-(dark) built; `/posts/[slug].astro` per-post page built + **render-verified** (`guides-launch` seeded from
-its dossier → `/posts/guides-launch/` returns 200, self-canonical, `noindex` under the dark gate, syndication
-pointer + `/guides/` CTA render). **Remaining:** step 3 `/library/` faceted index, step 4 the POST-REVIEW
-graduate-step wiring.
+🏗️ **Build progress:** steps 1–2 done Conv 063; **steps 3–4 done Conv 064 — the build is COMPLETE
+(all behind `LIBRARY_LIVE`, dark).**
+- **Step 1–2 (Conv 063):** `posts` collection + schema + `LIBRARY_LIVE` flag; `/posts/[slug].astro`
+  per-post page, render-verified (`guides-launch`).
+- **Step 3 (Conv 064):** `/library/` faceted index built — **facets only** (operator option B; live text
+  search deferred, `data-search` hook seeded for a no-rework add later). Browser-verified (All/Guides/
+  LinkedIn filter round-trip). Sitemap excludes `/library` + `/posts` while dark (closed a latent step-2
+  `/posts` gap).
+- **Step 4 (Conv 064):** dossier→site graduate step wired into `reference/POST-REVIEW.md` (+ the `/r-post`
+  summary note) — the field map (channel-lowercase, `published`→`pubDate`, provisional `title`/`description`)
+  + body-verbatim rule + launch sequencing. D3=A, manual at publish.
+- **Content model A (Conv 064):** header = Guides only (Library dropped — header is breakpoint-tight);
+  footer = Guides + Library (Writing retired); `/guides`↔`/library` cross-linked; the `/writing` **hub**
+  retired (per-article `/writing/<slug>/` URLs kept), back-link + JSON-LD section + "Latest writing" link
+  re-pointed to `/library`; `/guides` eyebrow "Writing"→"Guides" (the one prod-visible change). (DEC at close.)
+🔴 **Remaining = the LAUNCH, not the build:** VOICE-review the provisional on-site copy (below), then flip
+`LIBRARY_LIVE` with a GSC/sitemap pass — gated on the sequencing notes in the hopper.
 🔴 **Launch gate (Conv 063):** a graduated post carries NEW on-site `title`/`description` copy (the social
 post itself had none) — before the `LIBRARY_LIVE` flip the operator VOICE-reviews each + em-dash-surfaces
 them. `guides-launch`'s title/description are currently **PROVISIONAL** (CC-drafted, kept em-dash-free).
