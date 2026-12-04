@@ -237,3 +237,12 @@ the site, or a specific piece. Don't chase vanity metrics as the *goal* (counter
   the 40-years **Judgement thread** (personality / POV / candid stories), and runs a **set rhythm (~monthly
   now, biweekly the goal)** rather than "opportunistic, no schedule." Its own seed track in
   `content-backlog.md`. Operator direction. (DEC at /r-end.)
+- **Conv 064** — **on-site content library (POSSE) + content model A.** A new faceted, searchable-later
+  index **`/library/`** now spans every content type (guides · articles · posts), giving even a linkless
+  social post an on-site home (`/posts/<slug>/`); built dark behind `LIBRARY_LIVE`. This **supersedes the
+  Conv-039 "single-purpose pages, not a mixed index" framing** — `/library/` *is* the mixed index.
+  **Model A** settled the routes: `/guides/` stays the single header content door (curated pillar hub),
+  `/library/` is the footer-level browse-everything surface, and the standalone **`/writing/` hub is
+  retired** (per-article `/writing/<slug>/` URLs stay; the browse home is `/library/`). The dated
+  **Writing** stream still exists as those per-article pages gated by `WRITING_LIVE` ([WRITING-BUILDOUT]).
+  Operator direction. (DEC at /r-end.)

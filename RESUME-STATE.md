@@ -1,26 +1,27 @@
-**Conv:** 063 ended · **Machine:** MacMiniM4Pro · **Branch:** docs: `main`, code: `main`
+**Conv:** 064 ended · **Machine:** MacMiniM4Pro · **Branch:** docs: `main`, code: `main`
 
 ## Where we left off
 
-Conv 063 split in two. First, a GA4 "performance report" email exposed that the site's page-VIEW counts are
-badly polluted by the operator's **own Hamilton traffic** (~850 of 1,303 views, Nov 5 – Dec 2); fixed by an
-**activated** GA4 internal-traffic exclusion (IPv4 `home-IPv4/32` + IPv6 `/64`, future-only,
-non-retroactive), with a standing GA4 review folded into `[GOOGLE-SERVICES]` (`DEC-063-1`). Second, the
-**POSSE `[CONTENT-LIBRARY]` build steps 1–2** shipped dark: the `posts` collection + schema + the
-`LIBRARY_LIVE` flag, and the `/posts/[slug].astro` per-post page, with `guides-launch` seeded from its dossier
-+ render-verified.
+Conv 064 took **`[CONTENT-LIBRARY]` from mid-build to build-COMPLETE** and settled the content-route
+architecture as **model A** (`DEC-064-2`): `/guides/` is the single header content door, `/library/` is the
+footer browse-everything faceted index, and the `/writing/` **hub is retired** (per-article `/writing/<slug>/`
+URLs stay, browsed via Library). The `/library/` index shipped **facets-only** (`DEC-064-1`; search deferred),
+step 4 wired the dossier→site graduate step into `POST-REVIEW` (+ the pinned-anchor exception, `DEC-064-3`),
+and the real posts were graduated so the library now spans **guides + LinkedIn + X**. All of it is **dark
+behind `LIBRARY_LIVE`**. The one prod-visible change is the `/guides` eyebrow "Writing"→"Guides" — committed +
+pushed but **not yet deployed** to prod.
 
 ## Next action
 
-**Continue the content build-out** — two threads the operator queued for next conv:
-1. **`[WRITING-BUILDOUT]` — flip `WRITING_LIVE` + build the blog machinery** (operator's explicit Conv-063 FYI).
-2. **`[CONTENT-LIBRARY]` POSSE step 3 — the `/library/` faceted index** (continues the dark build; step 4 =
-   wiring the dossier→site graduate step into POST-REVIEW). ⬜ **Open A/B from Conv 063 — scope step 3 as:**
-   A) facets + live text search, or B) facets only to start. Also pending before the eventual `LIBRARY_LIVE`
-   flip: VOICE-review `guides-launch`'s **provisional** on-site `title`/`description` + em-dash surface.
+**The library LAUNCH** — the build is done; this is the only `[CONTENT-LIBRARY]` work left, and it needs the
+operator. On the `[CONTENT-LIBRARY]` row's launch gate:
+1. **VOICE + em-dash review of the provisional on-site copy** (operator rules each): `/library` hero/lede/meta,
+   the two cross-link strings, and the graduated posts' `title`/`description` (`guides-launch`, `x-judgement-throughline`).
+2. Then **flip `LIBRARY_LIVE`** (🔴 with/before `WRITING_LIVE` — sequencing), **deploy** (carries the eyebrow
+   change too), **mirror to staging**, and run the **GSC submit + sitemap pass** (`/r-submit-page-to-gsc`).
 
-Reason: both are the operator's stated next-conv work, and the POSSE thread is mid-flight with an unresolved
-scope question.
+Reason: the build is complete and verified; the launch is the natural next gate, but step 1 is the operator's
+VOICE call, so it leads. (Alternative thread if preferred: `[WRITING-BUILDOUT]` — now reshaped by model A.)
 
 ## 🔬 Carried findings
 _None._

@@ -2,9 +2,36 @@
 
 🔴 **Generated — do not edit.** A deterministic projection of `DECISIONS.md`: each entry's heading + its `Decision:` gist (tombstones = heading only). Regenerate with `.claude/scripts/gen-decisions-digest.sh`; `/r-end` refreshes it when `DECISIONS.md` changed. Load THIS file to scan for precedent, then open the cited `DEC-NNN-N` in `DECISIONS.md` for the full Decision/Rationale/Consequences.
 
-_As of 2026-12-03._
+_As of 2026-12-04._
 
 ---
+
+### DEC-064-4 — A non-working Chrome bridge is a hard blocker: signal + stop, retry after login
+
+When the Chrome bridge fails, signal the operator **immediately** and **STOP** — do not move
+on to other work. It is usually the browser's Claude extension logged out: say so plainly, do not retry or
+diagnose it as a code fault, and retry exactly what was intended once the operator confirms they have logged
+in.
+
+### DEC-064-3 — A pinned channel-anchor post is excluded from the on-site library
+
+A "starting" post that marks a channel's (re)launch **and** sits **pinned** at the top of it
+(e.g. the buyer-facing X pinned post, Conv 038) is **not graduated** to the site — it stays out of
+`/library`. Scoped to the *pinned-starter* role; ordinary posts on the same channel graduate normally.
+
+### DEC-064-2 — Content model A: two content surfaces; the `/writing` hub retired
+
+The site's content routes are settled as — **`/guides/` = the single header content door**
+(curated pillar hub, the SEO/GEO backbone); **`/library/` = the footer-level browse-everything** faceted
+index; the standalone **`/writing/` HUB is retired** (per-article `/writing/<slug>/` URLs stay). Library is
+kept **out of the header**. `/guides`↔`/library` cross-link; the article back-link + JSON-LD `section` + the
+`/guides` "Latest writing" link re-point to `/library`; the `/guides` hero eyebrow becomes "Guides".
+
+### DEC-064-1 — The `/library` index ships facets-only; live search deferred
+
+The `/library/` faceted index ships **facets only** — type-facet chips filtering a
+server-rendered, client-hidden list — with live **text search deferred**. Every item carries a `data-search`
+hook (lowercased title/description/pillar) so search drops in later with no rework.
 
 ### DEC-063-3 — POSSE `posts` relations are loose slug strings, not Astro `reference()`
 

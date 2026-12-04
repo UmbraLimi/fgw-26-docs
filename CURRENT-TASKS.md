@@ -274,12 +274,16 @@ cornerstone guides while the dated writing stream stays dark behind the new **`W
 (`consts.ts`, default `false`). This row is the **separate, later** buildout. Covers:
 - **Write the first real article(s)** — a whole content effort (per `reference/CHANNELS.md` pillars;
   CC drafts → operator approves).
-- **Flip `WRITING_LIVE = true`** (`consts.ts`) — one switch re-enables everything writing: the
-  "Latest writing" stream on `/guides/`, the `/writing/` hub + `/writing/<slug>/` pages (drops their
-  `noindex`, adds them to the sitemap), and the footer "Writing" link.
-- **Re-point `[BLOG-REDIRECT]` if desired** — `/blog` currently 301s to `/guides/` (Conv 057); consider
-  re-pointing to `/writing/` once the writing stream is live, if that becomes the better home.
-🔴 Gated behind `WRITING_LIVE` (`consts.ts`). Origin: Conv 056 hopper, promoted Conv 057.
+- **Flip `WRITING_LIVE = true`** (`consts.ts`) — ⚠️ **reshaped by model A (Conv 064):** the `/writing/`
+  **hub is retired** and there is **no footer "Writing" link**. So the flip now re-enables only: the
+  "Latest writing" stream on `/guides/` and the per-article **`/writing/<slug>/` pages** (drops their
+  `noindex`, adds them to the sitemap). Articles are **browsed via `/library/`**, not a dedicated hub.
+- 🔴 **Launch sequencing (model A):** `LIBRARY_LIVE` must flip **with or before** `WRITING_LIVE` — live
+  articles back-link to `/library` + carry a `/library` JSON-LD section, so flipping writing first would
+  point live pages at a dark library.
+- **`[BLOG-REDIRECT]`** — `/blog` 301s to `/guides/` and **stays there** under model A (the earlier
+  "re-point to `/writing/`" option is dropped — no hub to point at).
+🔴 Gated behind `WRITING_LIVE` (`consts.ts`). Origin: Conv 056 hopper, promoted Conv 057; reshaped Conv 064.
 
 ### [CASE-RECORD-SIGNOFF] · promoted Conv 014 · sign-off ✅ Conv 030 (row stays for the standing masking guard)
 ✅ Sign-off complete (operator + clients checked both `/record` artifacts, no changes).
@@ -515,6 +519,17 @@ _None._
 
 ## ✅ Completed (tags — full records in commits / `DECISIONS.md` / `docs/convs/`)
 
+- **Conv 064:** **`[CONTENT-LIBRARY]` build complete (steps 3–4) + content model A.** **Step 3:** the
+  `/library/` faceted index — facets only (operator option B; live search deferred, `data-search` hook
+  seeded), browser-verified. Sitemap excludes `/library` + `/posts` while dark (closed a latent step-2
+  `/posts` gap). **Step 4:** the dossier→site graduate step wired into `reference/POST-REVIEW.md` (+ a
+  pinned CHANNEL-ANCHOR exception — a pinned channel-starter is not graduated). **Model A:** header = Guides
+  only (Library dropped — header breakpoint-tight + sticky-title); footer = Guides + Library (Writing
+  retired); `/guides`↔`/library` cross-linked; `/writing` **hub** retired (per-article URLs kept, back-link
+  + JSON-LD section + "Latest writing" re-pointed to `/library`); `/guides` eyebrow "Writing"→"Guides" (one
+  prod-visible change). **Graduated** `x-judgement-throughline` (X) to the library. **Lint hygiene:**
+  `eslint.config.js` → `defineConfig` (cleared `ts(6387)`). **Process:** Chrome-bridge = blocker rule
+  (CLAUDE.md). `DEC-064-1..3`. Build done; the `LIBRARY_LIVE` launch (VOICE review + flip) remains.
 - **Conv 063:** **GA4 bot-traffic exclusion + POSSE build steps 1–2.** Diagnosed the first post-launch GA4
   performance report (Nov 5 – Dec 2): headline %s a near-zero-baseline artifact; page-VIEW counts polluted
   (~850 of 1,303 views from a few client-IDs) while Active Users (178) + Engaged sessions are sound.

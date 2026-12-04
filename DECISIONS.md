@@ -8,6 +8,62 @@ open the cited entry here. Full format: `reference/CONV-FORMAT.md`.
 
 ---
 
+## Conv 064
+
+### DEC-064-4 — A non-working Chrome bridge is a hard blocker: signal + stop, retry after login
+**Decision:** When the Chrome bridge fails, signal the operator **immediately** and **STOP** — do not move
+on to other work. It is usually the browser's Claude extension logged out: say so plainly, do not retry or
+diagnose it as a code fault, and retry exactly what was intended once the operator confirms they have logged
+in.
+**Rationale:** A bridge failure worked around silently leaves the operator unaware they must re-auth and the
+intended check undone. Alternative that lost: the prior CLAUDE.md wording ("ask to sign in rather than
+retrying") — too soft, it let work drift on past the blocker. Operator direction.
+**Consequences:** Sharpens the CLAUDE.md §Tooling Chrome-bridge rule (Conv 064). A dead bridge is now a
+stop-and-signal, retry-after-confirm.
+
+### DEC-064-3 — A pinned channel-anchor post is excluded from the on-site library
+**Decision:** A "starting" post that marks a channel's (re)launch **and** sits **pinned** at the top of it
+(e.g. the buyer-facing X pinned post, Conv 038) is **not graduated** to the site — it stays out of
+`/library`. Scoped to the *pinned-starter* role; ordinary posts on the same channel graduate normally.
+**Rationale:** A pinned channel-anchor serves a different purpose than a content post — it frames/anchors the
+channel, it is not a library entry. Alternative that lost: treat all posts uniformly (would list the anchor
+in the library alongside real content). Operator direction.
+**Consequences:** Encoded in `reference/POST-REVIEW.md`'s graduate step. The Conv-038 pinned X post stays
+un-graduated (and currently un-dossiered — a channel-anchor dossier could be back-filled for the record).
+`x-judgement-throughline` (a normal X post) was graduated this conv.
+
+### DEC-064-2 — Content model A: two content surfaces; the `/writing` hub retired
+**Decision:** The site's content routes are settled as — **`/guides/` = the single header content door**
+(curated pillar hub, the SEO/GEO backbone); **`/library/` = the footer-level browse-everything** faceted
+index; the standalone **`/writing/` HUB is retired** (per-article `/writing/<slug>/` URLs stay). Library is
+kept **out of the header**. `/guides`↔`/library` cross-link; the article back-link + JSON-LD `section` + the
+`/guides` "Latest writing" link re-point to `/library`; the `/guides` hero eyebrow becomes "Guides".
+**Rationale:** Three overlapping content doors (Guides / Writing / Library) with no hierarchy muddled the
+user's mental model; the header is space-constrained across breakpoints and competes with the sticky H1-title
+reveal, so it holds **one** content door. `/guides` has a distinct curated job; `/writing`'s only unique
+value (a chronological hub) is already covered by `/library`'s Articles facet + the `/guides` "Latest
+writing" block. Alternatives that lost: keep all three routes (the original **DEC-062-3 D1=A** "additive"
+framing — leaves the overlap + three footer links); and keeping Library **in** the header (crowds it).
+**Revises the D1 surface decision in `DEC-062-3`** (which kept `/writing` as a curated landing beside
+`/library`); D2–D5 of `DEC-062-3` stand.
+**Consequences:** `/writing/index.astro` deleted; the per-article URL home is deferred to
+`[WRITING-BUILDOUT]`; `WRITING_LIVE` now gates only the per-article pages + the `/guides` "Latest writing"
+block (no hub, no footer "Writing" link). 🔴 **Launch sequencing:** `LIBRARY_LIVE` must flip with or before
+`WRITING_LIVE` (live articles back-link to `/library`). `/blog` stays 301→`/guides/`. The one prod-visible
+change is the eyebrow; the rest is dark/dev-gated.
+
+### DEC-064-1 — The `/library` index ships facets-only; live search deferred
+**Decision:** The `/library/` faceted index ships **facets only** — type-facet chips filtering a
+server-rendered, client-hidden list — with live **text search deferred**. Every item carries a `data-search`
+hook (lowercased title/description/pillar) so search drops in later with no rework.
+**Rationale:** The current content set is a handful of items, so text search is cosmetic now while facets
+deliver the whole value; the facet data is shaped so search is a pure addition later. Alternative that lost:
+A) facets + live search now (matches the D1–D5 spec line but adds JS/state/a11y surface for value that only
+arrives with volume).
+**Consequences:** `/library` stays indexable (items in the HTML, JS only shows/hides); no URL-state/deep-link
+for facets yet (entry points land on "All" — low value: per-post `/posts/<slug>/` covers specific-post
+links, and `?type=` views would be `noindex` duplicates); search + URL-state arrive together later.
+
 ## Conv 063
 
 ### DEC-063-3 — POSSE `posts` relations are loose slug strings, not Astro `reference()`
