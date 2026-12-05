@@ -84,16 +84,20 @@ role, not the channel: ordinary posts on the same channel (e.g. `x-judgement-thr
 
 **Map the dossier → site frontmatter:**
 - `channel:` — **lowercase** the dossier channel to the enum value (`LinkedIn` → `linkedin`, `X` → `x`).
-- `pillar:` — copy as-is (a loose string, e.g. `launch (cross-pillar)` — NOT the guides pillar enum).
+- `tags:` — the post's cross-cutting labels as an array of lowercase strings (e.g. `["launch"]`,
+  `["judgement"]`). Posts carry **NO `pillar`** (Conv 065 schema unify — `pillar` is the guides/blog enum
+  only; a post's cross-cutting label is a `tag`).
+- `image:` — optional `images`-collection ref (a post signature; usually omitted — posts have none today).
 - `pubDate:` — the dossier's `published:` date.
 - `post_url:` — the live permalink (same as the dossier).
 - `links_out:` — `false` unless this post opts into the on-page **Related** block; only then set
   `related_article` / `related_posts` (loose slug strings, build-safe if unresolved).
 - `draft: false` (it is published).
-- 🔴 `title:` / `description:` — **NEW on-site copy the social post never had.** CC drafts them, **kept
+- 🔴 `title:` / `shortDescription:` — **NEW on-site copy the social post never had.** CC drafts them, **kept
   em-dash-free**, and marks them **PROVISIONAL**: they need the operator's **VOICE review + em-dash ruling
-  before the `LIBRARY_LIVE` flip** (the library-launch gate). Put a provenance comment at the top of the file
-  noting the graduation source + the provisional title/description.
+  before the `LIBRARY_LIVE` flip** (the library-launch gate). (`longDescription` optional for a large-card
+  blurb; `snippet` optional for SEO/GEO — Conv 065 two-tier descriptions.) Put a provenance comment at the
+  top of the file noting the graduation source + the provisional copy.
 
 **Body** = the approved **Final copy** verbatim (the vetted social copy stands), with its CTA rendered as a
 real markdown link (e.g. `→ [Read the three guides](/guides/)`).

@@ -181,6 +181,43 @@ Steering → Deciding) — seeds in `_cc/content-backlog.md`, run via `/r-post` 
 engines can lift clean answers — TL;DR / direct-answer blocks under key H2s, consistent entity naming
 (a content-shaping guideline; vendor "30–40% citation gain" figures unverified).
 
+### [LIBRARY-CARDS] · promoted Conv 065 · the /library + /guides card redesign (NEXT CONV)
+🎯 **Next-conv build (operator, Conv 065; split from the Conv-065 library build-out).** All card-visual
+changes — buildable **dark**, independent of the launch gate. Spec:
+- **Two formats:** `/library` = SMALL cards (shortDescription + optional small thumbnail); `/guides` hub =
+  LARGE cards (longDescription + bigger image). Needs a small-card variant of `Card` (today one component
+  varied by grid + description tier).
+- **Grid density:** `/library` responsive 1-up → 2-up (tablet) → 3-up (`lg`) → 4-up (`xl`); `/guides` stays
+  **3-up** (the cornerstone triptych mirroring the pillar triangle). Alt on file: flat 3-up for `/library`
+  if the 4th column reads cramped.
+- **Min card depth:** small cards get a ~10rem equal-height floor (tuned in-browser) so a short blurb
+  doesn't leave a stubby card; a thumbnail sits inside the floor, not added to it.
+- **Signature images on cards (image-optional):** render the resolved base `image` per item (guides =
+  `square` treatment; blog/posts = their image when they have one). No image → text-only card, **no
+  placeholder**. Guides show their engraving; blog/posts are text-only until they earn one.
+- **Left-edge bar + vertical type-label (ALL cards):** keep the existing **12px** inset colour bar; the
+  rotated type-label sits in the existing ~24px left-padding rail. By type: **guide** = pillar colour +
+  "GUIDE"; **article** = silver + "ARTICLE"; **post** = white + channel ("X"/"LINKEDIN"). Label
+  small/legible/muted (CC's call on size/colour). 🔴 **White post-bar needs a theme-aware keyline** so it
+  stays visible on a light-theme card (white-on-white otherwise). AA both themes.
+❓ **Open:** whether `/guides` keeps a small (non-paginated, non-punting) "latest writing" teaser or is
+cornerstones + diagram only. 🔴 Build dark; part of the combined library launch (gated on the first
+article — see `[CONTENT-LIBRARY]`).
+
+### [LIBRARY-BROWSE] · promoted Conv 065 · /library browse features (pagination · search · sort · tags)
+The non-card `/library` browse features, on the unified `contentBase` schema (incl. `tags`). Buildable
+**dark**. (Split from the Conv-065 library build-out; the operator's "ordered task" for these parts.)
+- **Pagination** — threshold = page-size **10** (activates once a surface exceeds 10 items). `/guides` gets
+  NO pagination (stays < 10; hub = cornerstones + `[PILLAR-DIAGRAM]` map; the Conv-064 cap-and-punt teaser
+  is DROPPED).
+- **Live search** — wire the seeded `data-search` hook (lowercased title + descriptions + pillar + tags)
+  to a search `<input>` filtering the pre-rendered list. Decide client- vs server-side.
+- **Date-sort** — newest/oldest on the dated stream.
+- **Tags/keywords facet** — selectable chip/select UI beside the type facets (the `tags` schema field
+  landed with the Conv-065 schema unify; this is the UI).
+🔴 `/library` is the single browse-everything surface (guides + articles + posts). Part of the combined
+library launch (gated on the first article — see `[CONTENT-LIBRARY]`).
+
 ---
 
 ## 📋 Unordered
@@ -241,15 +278,22 @@ stream, dark behind `WRITING_LIVE`).
   footer = Guides + Library (Writing retired); `/guides`↔`/library` cross-linked; the `/writing` **hub**
   retired (per-article `/writing/<slug>/` URLs kept), back-link + JSON-LD section + "Latest writing" link
   re-pointed to `/library`; `/guides` eyebrow "Writing"→"Guides" (the one prod-visible change). (DEC at close.)
-🔴 **Remaining = the LAUNCH, not the build.** The `LIBRARY_LIVE` flip (with a GSC/sitemap pass) is gated on:
-🔴 **(1) Pre-flip VOICE + em-dash review of ALL provisional on-site copy** (CC-drafted, kept em-dash-free —
-operator rules each; promoted from the Conv-064 hopper):
-- (a) `/library/` hero **H1** ("Everything in one place") + **lede** + meta **`description`**;
+🔴 **Remaining = the LAUNCH, not the build.** 🆕 **Launch gated on the FIRST BLOG ARTICLE — ONE COMBINED
+LAUNCH with writing (operator, Conv 065; DEC at /r-end).** The operator will not go live until the first real
+article is written; at that point `LIBRARY_LIVE` + `WRITING_LIVE` flip **together** (library index + writing
+stream + the indexed first article), then deploy → mirror staging → GSC submit. So **`[WRITING-BUILDOUT]`
+(write the first article) is now the gating task** for the whole library launch. The `LIBRARY_LIVE` flip
+(with a GSC/sitemap pass) is gated on:
+✅ **(1) Pre-flip VOICE + em-dash review of ALL provisional on-site copy — DONE Conv 065** (operator ruled
+each; em-dash scan clean across all new copy). Settled copy below; the `/library` lede + meta were revised to
+"guide, article, and social post" (operator, Conv 065), and the schema-unify's 3 guide `shortDescription`s +
+2 post `tags` were also VOICE-approved this conv.
+- (a) `/library/` hero **H1** ("Everything in one place") + **lede** + meta **`description`**; ✅
 - (b) the two **cross-link** strings — `/library`: "New here? Start with the cornerstone guides."; `/guides`:
-  "Browse the full library";
+  "Browse the full library"; ✅
 - (c) each **graduated post's** new on-site `title`/`description` — `guides-launch` (LinkedIn) +
   `x-judgement-throughline` (X). The post **bodies** are vetted social copy and stand; only the on-site
-  title/description are new.
+  title/description are new. ✅
 🔴 **(2) Launch sequencing — `LIBRARY_LIVE` flips with or BEFORE `WRITING_LIVE`** (model A): live articles
 back-link to `/library` + carry a `/library` JSON-LD section, so flipping `WRITING_LIVE` first would point
 live pages at a dark library. Never flip `WRITING_LIVE` ahead of `LIBRARY_LIVE`.
@@ -269,11 +313,15 @@ live numbers (Chrome) and writes the blocks. Cross-content pipeline view: **`/r-
 wanted later, add a cadence entry to the r-start mechanism (`DEC-035-4`).
 
 ### [WRITING-BUILDOUT] · promoted Conv 057 · build out real articles + re-enable the writing stream
+🆕 **Now the GATING TASK for the combined library launch (operator, Conv 065).** No longer the "separate,
+later" buildout it was at Conv 057: the operator will not launch the library until the first real article
+is written, and at that point `LIBRARY_LIVE` + `WRITING_LIVE` flip **together** (see `[CONTENT-LIBRARY]`
+launch gate). So writing the first article is the single thing standing between here and the combined launch.
 Deferred by the **guides-only launch** (`DEC-056-3`, shipped Conv 057): the site went live with the 3
-cornerstone guides while the dated writing stream stays dark behind the new **`WRITING_LIVE`** flag
-(`consts.ts`, default `false`). This row is the **separate, later** buildout. Covers:
+cornerstone guides while the dated writing stream stays dark behind the **`WRITING_LIVE`** flag
+(`consts.ts`, default `false`). Covers:
 - **Write the first real article(s)** — a whole content effort (per `reference/CHANNELS.md` pillars;
-  CC drafts → operator approves).
+  CC drafts → operator approves). 🔑 The first one triggers the combined launch.
 - **Flip `WRITING_LIVE = true`** (`consts.ts`) — ⚠️ **reshaped by model A (Conv 064):** the `/writing/`
   **hub is retired** and there is **no footer "Writing" link**. So the flip now re-enables only: the
   "Latest writing" stream on `/guides/` and the per-article **`/writing/<slug>/` pages** (drops their
@@ -525,6 +573,17 @@ _None._
 
 ## ✅ Completed (tags — full records in commits / `DECISIONS.md` / `docs/convs/`)
 
+- **Conv 065:** **Agent-discovery watch** (Conv-065 snapshot + §10 assessment; disposition held, next watch
+  Conv 75). **Content-schema unification** — unified guides/blog/posts on a shared `contentBase` (two-tier
+  `shortDescription`/`longDescription` + SEO `snippet`, `images`-ref `image`, `tags`; posts `pillar`→`tags`;
+  blog `heroImage` coexists; guide=tangible / pillar=conceptual encoded in the schema), migrated 6 content
+  files + 5 consumer pages, shipped **dark** (typecheck+build clean, render-verified in dev; `cc4b5e0`).
+  **Launch-gate VOICE review complete** — all provisional `/library` copy ruled; lede + meta revised to
+  "guide, article, and social post"; 3 guide `shortDescription`s + 2 post `tags` approved. **Library launch
+  re-gated on the FIRST BLOG ARTICLE** → one combined library+writing launch (`[WRITING-BUILDOUT]` now the
+  gating task). Promoted **`[LIBRARY-CARDS]`** (next-conv card redesign) + **`[LIBRARY-BROWSE]`** (pagination/
+  search/date-sort/tags), split from the library build-out. `reference/POST-REVIEW.md` field map corrected to
+  the new schema. `DEC-065-1..3`.
 - **Conv 064:** **`[CONTENT-LIBRARY]` build complete (steps 3–4) + content model A.** **Step 3:** the
   `/library/` faceted index — facets only (operator option B; live search deferred, `data-search` hook
   seeded), browser-verified. Sitemap excludes `/library` + `/posts` while dark (closed a latent step-2

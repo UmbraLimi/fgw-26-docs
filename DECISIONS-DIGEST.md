@@ -6,6 +6,37 @@ _As of 2026-12-04._
 
 ---
 
+### DEC-065-3 — Library card + browse design; split the build into `[LIBRARY-CARDS]` + `[LIBRARY-BROWSE]`
+
+Two card formats — `/library` = SMALL cards (shortDescription + optional small thumbnail),
+`/guides` hub = LARGE cards (longDescription + bigger image). `/library` grid responsive 1-up → 2-up → 3-up
+(`lg`) → 4-up (`xl`); `/guides` stays **3-up** (the cornerstone triptych). Small cards get a ~10rem
+equal-height floor. Card images are **image-optional** (render the piece's `image` if present — guides =
+`square` treatment — else text-only, **no placeholder**). Left-edge: keep the existing **12px** inset colour
+bar + add a rotated vertical type-label in the existing ~24px left-padding rail — **guide** = pillar colour +
+"GUIDE", **article** = silver + "ARTICLE", **post** = white + channel ("X"/"LINKEDIN"); the white post-bar
+gets a theme-aware keyline for light-theme legibility. The build splits into **`[LIBRARY-CARDS]`** (the
+next-conv card redesign) + **`[LIBRARY-BROWSE]`** (pagination threshold/page-size **10**, live search,
+date-sort, tags facet). `/guides` gets **no** pagination (guides < 10); the Conv-064 cap-and-punt "Latest
+writing" teaser is **dropped**.
+
+### DEC-065-2 — The library launch is gated on the first blog article; library + writing launch together
+
+Do **not** flip `LIBRARY_LIVE` until the first real blog article is written. At that point
+`LIBRARY_LIVE` **and** `WRITING_LIVE` flip **together** (library index + writing stream + the indexed first
+article), then deploy → mirror staging → GSC submit. `[WRITING-BUILDOUT]` (write the first article) becomes
+the gating task for the whole library launch.
+
+### DEC-065-1 — Unify the content schema on a shared base with two-tier descriptions
+
+Guides, blog (articles) and posts all extend a shared `contentBase` (`title`,
+`shortDescription` req, `longDescription` opt, `snippet` opt for SEO/GEO, `image` optional `images`-ref,
+`tags`, `draft`); meta fallback chain `snippet → longDescription → shortDescription`. Small cards render
+`shortDescription`, large cards `longDescription`. Per type: **guides** override `image` to **required**, keep
+`pillar`(enum)/`order`/`glossary`; **blog** keep `pillar`(enum,opt)/dates + `heroImage` (coexists with the
+signature `image`); **posts** drop the loose `pillar` in favour of `tags`, add channel/dates/post_url/
+related_*/links_out. Migrate the 6 content files + 5 consumer pages **before** the library launch.
+
 ### DEC-064-4 — A non-working Chrome bridge is a hard blocker: signal + stop, retry after login
 
 When the Chrome bridge fails, signal the operator **immediately** and **STOP** — do not move

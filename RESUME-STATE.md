@@ -1,27 +1,31 @@
-**Conv:** 064 ended · **Machine:** MacMiniM4Pro · **Branch:** docs: `main`, code: `main`
+**Conv:** 065 ended · **Machine:** MacMiniM4Pro · **Branch:** docs: `main`, code: `main`
 
 ## Where we left off
 
-Conv 064 took **`[CONTENT-LIBRARY]` from mid-build to build-COMPLETE** and settled the content-route
-architecture as **model A** (`DEC-064-2`): `/guides/` is the single header content door, `/library/` is the
-footer browse-everything faceted index, and the `/writing/` **hub is retired** (per-article `/writing/<slug>/`
-URLs stay, browsed via Library). The `/library/` index shipped **facets-only** (`DEC-064-1`; search deferred),
-step 4 wired the dossier→site graduate step into `POST-REVIEW` (+ the pinned-anchor exception, `DEC-064-3`),
-and the real posts were graduated so the library now spans **guides + LinkedIn + X**. All of it is **dark
-behind `LIBRARY_LIVE`**. The one prod-visible change is the `/guides` eyebrow "Writing"→"Guides" — committed +
-pushed but **not yet deployed** to prod.
+Conv 065 ran the DUE agent-discovery watch (held, next Conv 75), then turned — operator-led — into a full
+**content-schema unification**: guides/blog/posts now extend a shared `contentBase` with **two-tier
+descriptions** (`shortDescription` for small cards, `longDescription` for large, `snippet` for SEO), a
+signature `image` ref, and `tags`; posts dropped the loose `pillar` for `tags`. Migrated + shipped **dark**,
+verified (`cc4b5e0`; `DEC-065-1`). The library **launch-gate VOICE review is complete** (all provisional
+`/library` copy ruled; lede/meta → "guide, article, and social post"). The library launch was **re-gated on
+the first blog article** — `LIBRARY_LIVE` + `WRITING_LIVE` now flip **together** (`DEC-065-2`), so
+`[WRITING-BUILDOUT]` is the gating task. The card system was fully specified and split into two new Ordered
+rows: **`[LIBRARY-CARDS]`** (the next-conv card redesign) + **`[LIBRARY-BROWSE]`** (pagination @10 / search /
+date-sort / tags facet), both post-launch on the clean schema (`DEC-065-3`).
 
 ## Next action
 
-**The library LAUNCH** — the build is done; this is the only `[CONTENT-LIBRARY]` work left, and it needs the
-operator. On the `[CONTENT-LIBRARY]` row's launch gate:
-1. **VOICE + em-dash review of the provisional on-site copy** (operator rules each): `/library` hero/lede/meta,
-   the two cross-link strings, and the graduated posts' `title`/`description` (`guides-launch`, `x-judgement-throughline`).
-2. Then **flip `LIBRARY_LIVE`** (🔴 with/before `WRITING_LIVE` — sequencing), **deploy** (carries the eyebrow
-   change too), **mirror to staging**, and run the **GSC submit + sitemap pass** (`/r-submit-page-to-gsc`).
+**`[LIBRARY-CARDS]`** — the operator's named next-conv build. The card redesign, buildable **dark** on the
+unified schema: two formats (`/library` small, `/guides` large), image-optional cards, library grid
+1→2→3→4 responsive (guides stays 3-up), the left-edge colour bar + vertical type-label (guide="GUIDE",
+article=silver/"ARTICLE", post=white/channel + a theme-aware keyline), and the ~10rem small-card min-depth.
+Full spec in the `[LIBRARY-CARDS]` board row.
 
-Reason: the build is complete and verified; the launch is the natural next gate, but step 1 is the operator's
-VOICE call, so it leads. (Alternative thread if preferred: `[WRITING-BUILDOUT]` — now reshaped by model A.)
+Reason: the operator explicitly said the card changes are next-conv work. Note the **actual launch** is gated
+on writing the **first blog article** (`[WRITING-BUILDOUT]`) — that's the content effort standing between
+here and the combined library+writing launch, separate from the card build.
+
+**Cadence:** `[GOOGLE-SERVICES]` GSC/GA4 sweep due ~Conv 68; `[AGENT-DISCOVERY-WATCH]` next Conv 75.
 
 ## 🔬 Carried findings
 _None._

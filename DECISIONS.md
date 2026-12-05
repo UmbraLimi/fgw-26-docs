@@ -8,6 +8,63 @@ open the cited entry here. Full format: `reference/CONV-FORMAT.md`.
 
 ---
 
+## Conv 065
+
+### DEC-065-3 — Library card + browse design; split the build into `[LIBRARY-CARDS]` + `[LIBRARY-BROWSE]`
+**Decision:** Two card formats — `/library` = SMALL cards (shortDescription + optional small thumbnail),
+`/guides` hub = LARGE cards (longDescription + bigger image). `/library` grid responsive 1-up → 2-up → 3-up
+(`lg`) → 4-up (`xl`); `/guides` stays **3-up** (the cornerstone triptych). Small cards get a ~10rem
+equal-height floor. Card images are **image-optional** (render the piece's `image` if present — guides =
+`square` treatment — else text-only, **no placeholder**). Left-edge: keep the existing **12px** inset colour
+bar + add a rotated vertical type-label in the existing ~24px left-padding rail — **guide** = pillar colour +
+"GUIDE", **article** = silver + "ARTICLE", **post** = white + channel ("X"/"LINKEDIN"); the white post-bar
+gets a theme-aware keyline for light-theme legibility. The build splits into **`[LIBRARY-CARDS]`** (the
+next-conv card redesign) + **`[LIBRARY-BROWSE]`** (pagination threshold/page-size **10**, live search,
+date-sort, tags facet). `/guides` gets **no** pagination (guides < 10); the Conv-064 cap-and-punt "Latest
+writing" teaser is **dropped**.
+**Rationale:** small vs large cards distinguish the dense browse index from the curated hub; guides are few
+so pagination there is pointless; image-optional ships value as the engraving programme fills in, without
+fake filler; the 12px bar + 24px rail already exist, so vertical labels need no width change (the earlier
+"8px can't hold text" worry dissolved). Alternatives that lost: placeholder images / gate-until-all-imaged
+(filler vs honesty); a flat 3-up library; widening the bar for the labels (the rail suffices).
+**Consequences:** two Ordered board rows (`[LIBRARY-CARDS]`, `[LIBRARY-BROWSE]`), all post-launch and
+buildable dark on the unified schema; the card redesign is the named next-conv build.
+
+### DEC-065-2 — The library launch is gated on the first blog article; library + writing launch together
+**Decision:** Do **not** flip `LIBRARY_LIVE` until the first real blog article is written. At that point
+`LIBRARY_LIVE` **and** `WRITING_LIVE` flip **together** (library index + writing stream + the indexed first
+article), then deploy → mirror staging → GSC submit. `[WRITING-BUILDOUT]` (write the first article) becomes
+the gating task for the whole library launch.
+**Rationale:** a live article requires `WRITING_LIVE`, and the standing sequencing footgun requires
+`LIBRARY_LIVE` to flip with or before `WRITING_LIVE`; an indexed library linking to `noindex` articles is
+incoherent — so the two launches merge. Bonus: it makes the library's "guide, article, and social post" copy
+accurate at launch rather than aspirational. Alternative that lost: a library-only launch now with the
+writing stream still dark (the incoherent half-state), or launching before any article exists.
+**Consequences:** the library (built + copy-ready, all approved) now waits on content; `[CONTENT-LIBRARY]`
+launch gate + `[WRITING-BUILDOUT]` updated to the merged launch; the entire launch rides on the first article.
+
+### DEC-065-1 — Unify the content schema on a shared base with two-tier descriptions
+**Decision:** Guides, blog (articles) and posts all extend a shared `contentBase` (`title`,
+`shortDescription` req, `longDescription` opt, `snippet` opt for SEO/GEO, `image` optional `images`-ref,
+`tags`, `draft`); meta fallback chain `snippet → longDescription → shortDescription`. Small cards render
+`shortDescription`, large cards `longDescription`. Per type: **guides** override `image` to **required**, keep
+`pillar`(enum)/`order`/`glossary`; **blog** keep `pillar`(enum,opt)/dates + `heroImage` (coexists with the
+signature `image`); **posts** drop the loose `pillar` in favour of `tags`, add channel/dates/post_url/
+related_*/links_out. Migrate the 6 content files + 5 consumer pages **before** the library launch.
+**Rationale:** one human `description` field was doing two jobs inconsistently (long/evocative on guides,
+short one-liner on posts) alongside the SEO `snippet` — the short/long split just names that. A shared base
+ends per-type drift and lands the `image`/`tags` foundation the post-launch card images + tags facet need.
+Posts' `pillar` was a misused free string (really a cross-cutting tag). Migrating now is cheapest (tiny
+content set, library dark) vs re-migrating live content post-launch. The guide=tangible (a page) vs
+pillar=conceptual (what the reader must understand) distinction is why `pillar` stays a slot separate from
+the guide. Alternatives that lost: two description fields with the long one doubling as the SEO meta
+(rejected — SEO pulls differently from a human blurb); launch-first-then-unify (rejected — re-migrates live
+content + reviews copy twice).
+**Consequences:** `content.config.ts` carries `contentBase`; 6 content files + 5 consumer pages migrated;
+shipped dark, typecheck + build clean, render-verified (`cc4b5e0`). New guide `shortDescription`s + post
+`tags` authored and VOICE-approved. `reference/POST-REVIEW.md` graduate-step field map corrected
+(`pillar`→`tags`, `description`→`shortDescription`). Foundation for `[LIBRARY-CARDS]` + `[LIBRARY-BROWSE]`.
+
 ## Conv 064
 
 ### DEC-064-4 — A non-working Chrome bridge is a hard blocker: signal + stop, retry after login
