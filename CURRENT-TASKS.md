@@ -207,13 +207,11 @@ tokens. `/library` → small cards, image-optional thumbnails (square treatment;
 responsive 1→2→3→4 grid, per-type bars + labels (GUIDE/ARTICLE/LINKEDIN/X), type moved off the eyebrow onto
 the edge label. `/guides` hub → large cards gained the "GUIDE" label (triptych + long descriptions intact).
 Typecheck + build clean; dark + light verified via Chrome.
-⚠️ **Caveat (operator's eye): the white POST bar is near-invisible in LIGHT theme** (white-on-cream) even
-with the strengthened `--faint` keyline — it reads boldly in dark theme, and the vertical "X"/"LINKEDIN"
-label carries the type in both. This is inherent to the operator-chosen "white"; options if it matters:
-keep white (label-carried), use a visible light-grey for posts, or drop the post bar and rely on the label.
-❓ **Open (unchanged):** whether `/guides` keeps a small (non-paginated, non-punting) "latest writing" teaser
-or is cornerstones + diagram only. 🔴 Dark; part of the combined library launch (gated on the first article —
-see `[CONTENT-LIBRARY]`).
+✅ **White post-bar — operator ruling Conv 066: fine as-is.** The vertical "X"/"LINKEDIN" label carries the
+type; the white bar reads boldly in dark, subtly in light, and that's accepted. No change.
+✅ **/guides teaser — resolved Conv 066: cornerstones + diagram ONLY (no teaser).** The "latest content"
+idea moves to the HOME PAGE instead → new row `[HOME-LATEST]`. 🔴 Card build is done + dark; the cards ship
+with the combined library launch (gated on the first article — see `[CONTENT-LIBRARY]`).
 
 ### [LIBRARY-BROWSE] · promoted Conv 065 · /library browse features (pagination · search · sort · tags)
 The non-card `/library` browse features, on the unified `contentBase` schema (incl. `tags`). Buildable
@@ -232,6 +230,30 @@ library launch (gated on the first article — see `[CONTENT-LIBRARY]`).
 ---
 
 ## 📋 Unordered
+
+### [HOME-LATEST] · promoted Conv 066 · home-page "latest content" section (skill-curated)
+A section on the LIVE home page showing **2** content pieces in the new **small-card format**
+(`[LIBRARY-CARDS]`). Operator direction Conv 066 — the dropped `/guides` teaser idea, relocated to home.
+🆕 **Design (operator, Conv 066): the 2 cards are a STORED, operator-curated selection — the section does NOT
+recompute at build; it changes ONLY when the operator runs a skill.** This dissolves the undated-guide
+ranking problem (no auto-sort) — a run proposes the latest dated pieces, then lets the operator optionally
+swap one for a guide. (Supersedes the Conv-066 auto-rank A/B.)
+🏗️ **BUILT Conv 066 (dark) — skill + section + data + shared-card extraction. Typecheck+build clean,
+browser-verified in dev.**
+- **Skill `/r-home-latest`** (`.claude/skills/r-home-latest/SKILL.md`): computes the 2 latest NON-DRAFT dated
+  pieces (posts + articles by `pubDate`), presents them, offers a guide swap (which slot / which guide, ruled
+  one at a time), writes the 2-item selection to `fgw-26/src/data/home-latest.json`. Reads collections, writes
+  that one file; never commits.
+- **Data** `src/data/home-latest.json` (`{items:[{type,slug},…]}`, default = the 2 current posts).
+- **Home section** (`index.astro`): a gated "Latest / Fresh from the library" section rendering the stored 2
+  as small cards + a "Browse the full library" link; `showLatest = LIBRARY_LIVE || DEV`; static (reads the
+  file, never recomputes).
+- **Shared-card extraction** (also tidies `[LIBRARY-CARDS]`): `lib/contentCard.ts` (`guideCard`/`articleCard`/
+  `postCard`/`haystack` + image resolver) + `components/ContentCard.astro`; `/library` refactored onto them so
+  home + library share one card look. Library re-verified (6 cards intact).
+❓ **Confirm (my read, easily changed):** the "latest" base = posts + articles vs social posts only.
+🔴 **Gated on the combined library launch:** selected posts/articles stay dark until `LIBRARY_LIVE` +
+`WRITING_LIVE` flip; part of the one combined-deploy payload (schema unify + cards + home-latest + eyebrow).
 
 ### [CONTENT-LIBRARY] · added Conv 062 · on-site type-filtered content library (POSSE)
 The design thread for giving every content piece a canonical on-site home + a **type-faceted, searchable
