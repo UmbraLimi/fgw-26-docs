@@ -498,18 +498,24 @@ date:** bump `Expires` further out (and re-confirm the contact). (Promoted Conv 
 initiative, **refreshed every `[AGENT-DISCOVERY-WATCH]`** (not a one-shot deferral). Each watch reconciles
 its findings into this row; the full per-watch assessment ledger lives in `AGENT-DISCOVERABILITY.md` §10.
 **Act-point ~20–30 convs out (~Conv 75–85, operator Conv 055)** — until then we hold and keep the read current.
+🔁 **Conv 065 re-weigh (held — not acting yet):** a quiet watch, **no tier changes.** Gates still hold
+(`[PROD-DEPLOY-BAN]` binds; Deciding → flip stays the priority; act-point ~Conv 75–85). The only sharpened
+delta: the **Tier 3 manifest re-pin** got *more* clearly right — the manifest layer diverged **further**
+(AgentCard added Linux-Foundation backing; `ai-agent.json` now a confirmed also-ran, no adoption count, no
+standards track), so the re-pin is the one move whose evidence strengthened. Full read: §10 Conv-065.
 🔁 **Conv 055 re-weigh (held — not acting yet):** gates unchanged (`[PROD-DEPLOY-BAN]` binds; Deciding → flip
 stays the priority). When acting begins, the live candidates are the **Tier 1 keystone
 `[DATA-PRIVATE-SCHEMA]`** (internal `src/data` refactor, ban-independent, prerequisite for everything
 agent-facing) and the **Tier 3 manifest re-pin** (below). Build-now-ship-later vs blocked split: §10
 Conv-055 assessment.
-🔴 **Open caveat — the manifest bet is now the losing horse:** the Conv-055 watch confirms A2A **AgentCard**
-(`/.well-known/agent-card.json`, signed cards v1.0) pulled ahead while **`ai-agent.json` faded**. Our L1
-commitment to `ai-agent.json` (`AGENT-DISCOVERABILITY.md` §2/§5/§9) stays on-record as our stated bet
-**until re-pinned** — it must not be inherited silently into any `[AGENT-PROFILE]` work. Re-pinning is a
-ban-free docs edit, held per the act-horizon above.
+🔴 **Open caveat — the manifest bet is the losing horse (gap WIDENED at Conv 065):** A2A **AgentCard**
+(`/.well-known/agent-card.json`, signed cards v1.0, now Linux-Foundation-donated) keeps pulling ahead while
+**`ai-agent.json` has faded to a confirmed also-ran** (Conv-065 watch: no adoption count, no W3C/IETF
+track). Our L1 commitment to `ai-agent.json` (`AGENT-DISCOVERABILITY.md` §2/§5/§9) stays on-record as our
+stated bet **until re-pinned** — it must not be inherited silently into any `[AGENT-PROFILE]` work.
+Re-pinning is a ban-free docs edit, held per the act-horizon above.
 ✅ **Conv 045 (origin):** first watch + assessment (`DEC-045-1`); operator decided **start nothing now**;
-candidate rows in §9, dispositions in §10. Next re-weigh: the **Conv 65** watch.
+candidate rows in §9, dispositions in §10. Next re-weigh: the **Conv 75** watch.
 
 ## ⏸️ Parked
 

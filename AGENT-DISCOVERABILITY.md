@@ -149,6 +149,54 @@ only surfaces, never runs). Two triggers live there now — `[AGENT-DISCOVERY-WA
 refactor to reach for only if cadence tasks proliferate. (`DEC-035-4`; adopted from fps
 `DEC-145-1`/`DEC-151-2`.)
 
+#### Landscape snapshot — Conv 065 `[checked: web search, Conv 065 — all external facts volatile, secondary-sourced; primary pages (IETF datatracker, W3C charter draft, Aiia/A2A specs, Cloudflare Radar) surfaced in results but not individually re-fetched this pass]`
+
+Deltas vs the Conv-055 snapshot below. **Net:** a quiet watch. The **transport/verification** layers
+(Web Bot Auth, MCP registries) held roughly where Conv-055 left them — incremental, no leap. The
+**manifest layer our L1 bet rides diverged *further* against us** — A2A's **AgentCard** added
+institutional weight (Linux Foundation) while `ai-agent.json` reads as a confirmed also-ran. **WebMCP**'s
+W3C track inched **one procedural notch** (now an actual draft charter, still unapproved). Adoption
+figures **unchanged** (sources still cite the April-2026 Radar snapshot). This sharpens — again — the §10
+🔴 on re-pinning the `ai-agent.json` commitment to AgentCard; nothing else moved enough to change the read.
+
+- **Web Bot Auth (our L3) — stable, no leap.** `draft-ietf-webbotauth-httpsig-protocol` is still a WG
+  Internet-Draft (rev `-00`, dated **1 Sep 2026**, expires 5 Mar 2027), intended **Standards Track**,
+  IESG state only **"I-D Exists"** (no shepherd, no telechat assigned). WG **Active** (chairs Schinazi /
+  Shekh-Yusef, AD Bishop). Companion drafts progressing: anonymous bot auth (`draft-rescorla-anonymous-webbotauth-01`,
+  Jul 2026), registry + Signature Agent card (`draft-meunier-webbotauth-registry-03`, Jun 2026). **Still
+  no RFC**, still early in the WG process. (Conv-055 had it fresh off WG adoption + the IETF-126 22/6/5
+  poll; since then it has advanced procedurally but not dramatically.)
+- **MCP registry + directories — counts steady, still irreconcilable.** Official registry ~**44.8k**
+  names (17 Oct) → ~**53k** records (1 Nov); one source cites **67.6k** listings (19 Nov). Glama
+  ~**124,960** (Nov). Smithery **"27,365+"**, now a plain directory **powered by Arcade** (hosted proxy
+  ended 31 Oct, as Conv-055 flagged). PulseMCP still no public total / submissions paused. The
+  "**discovery is now the load-bearing problem**" framing (five registries, five counts) persists.
+  Registry governance maturity not re-confirmed this pass (was "preview, no durability guarantees" at
+  Conv 045).
+- **Manifest layer (`ai-agent.json`, our L1) — diverged further, against us.** A2A **AgentCard** confirmed
+  canonical at **`/.well-known/agent-card.json`**, **donated to the Linux Foundation**, carries JWS
+  signatures, RFC 8615 `Link: rel="service-desc"` discovery. `ai-agent.json` (Aiia spec, late Mar 2026)
+  **barely surfaces** — explicitly listed among "also-rans that lack AgentCard's institutional backing,"
+  **no published adoption count, no W3C/IETF track**. The `/.well-known/agent.json` namespace stays
+  contested (three draft specs). → Directly reinforces §10's 🔴: re-pin the `ai-agent.json` commitment
+  (§2/§5/§9) to AgentCard before any `[AGENT-PROFILE]` work; the gap widened, it did not close.
+- **WebMCP — inched one procedural notch, still pre-standard.** Moved from the Conv-055 "W3C Strategy
+  Team discussion paper" to an actual **draft charter** for the Agentic Web WG (names WebMCP; deliverable
+  renamed **"Site capabilities for agents"**), now **in horizontal review before Advisory Committee
+  review**; the strategy issue is labeled **"In Charter Refinement."** WebMCP itself is **still a Draft
+  Community Group Report** in the Web ML CG, **not Standards Track**; **charter not approved**. Still
+  overkill for a static portfolio; watch.
+- **Agent-readiness adoption — no movement in published figures.** Sources still cite the **April-2026**
+  Radar snapshot: MCP Server Cards + API Catalogs combined on **<15 of ~200k** domains; **~4%** declare AI
+  prefs (Content Signals); **3.9%** pass markdown negotiation; ~78% have a robots.txt (mostly
+  search-crawler-oriented). One third-party sample puts MCP Server Cards at **0.7–1.1%**. No newer Radar
+  figure surfaced (dataset said to refresh weekly, but nothing newer published that this pass found).
+  Being early here **remains a genuine minority position** — unchanged from Conv 055.
+- **NLWeb — no new signal; weakly sourced.** No **Build-2026 / Ignite-2026** coverage found this pass.
+  Adoption described as **flat into mid-2026**; its MCP-server endpoint still cited as its most defensible
+  feature; same early-adopter list (Eventbrite, Shopify, Tripadvisor, O'Reilly, Hearst…). No evidence a
+  major assistant committed to preferring NLWeb endpoints. Treat as **stalled**, as at Conv 055.
+
 #### Landscape snapshot — Conv 055 `[checked: web search, Conv 055 — all external facts volatile, mostly secondary-sourced; primary pages (W3C charter draft, IETF datatracker, Cloudflare docs) not re-fetched this pass]`
 
 Deltas vs the Conv-045 snapshot below. **Net:** the **transport + verification** layers kept hardening
@@ -267,6 +315,34 @@ bet on `ai-agent.json`.
 
 Each `[AGENT-DISCOVERY-WATCH]` run re-weighs the §9 menu against its fresh snapshot (§7) and records the
 read here, newest-first; the terse standing state is reconciled into the `[AGENT-INITIATIVE]` board row.
+
+### Conv 065 — `[watch-driven assessment, Conv 065]`
+
+Re-weigh against the §7 Conv-065 snapshot. **No tier changes from Conv 055** — the snapshot was quiet and
+every gate still holds (`[PROD-DEPLOY-BAN]` binds; the Deciding guide → content flip is still the declared
+priority; act-point still **~Conv 75–85**). The one thing the deltas *sharpen*:
+
+- 🔴 **Tier 3 (re-pin the manifest bet) got more clearly right, not less.** The manifest layer diverged
+  **further** this watch — AgentCard added Linux-Foundation backing + confirmed `/.well-known/agent-card.json`;
+  `ai-agent.json` is now a confirmed also-ran with no adoption count and no standards track. The re-pin
+  (`ai-agent.json` → A2A **AgentCard**; correct §2/§5/§9) stays a **ban-free docs edit** and is the one
+  move whose *evidence base strengthened* since Conv 055. Still **held** per the act-horizon, but it is the
+  least-regret first action whenever acting begins, and the AgentCard field-mapping from §5 can be drafted
+  the moment we start.
+- **Tiers 1/2/4 unchanged.** Tier 1 `[DATA-PRIVATE-SCHEMA]` (keystone `src/data` refactor, ban-independent,
+  better-than-status-quo masking even if MCP never ships) remains the buildable-today keystone; Tier 2 the
+  JSON-LD `Person` half of `[AGENT-PROFILE]` (overlaps `[SITE-STRUCTURED-DATA]`, schema.org not volatile);
+  Tier 4 `[AGENT-MCP]` buildable-locally-but-not-shippable. No snapshot movement touched their standing.
+- **Blocked-until-live unchanged.** `[AGENT-DIRECTORY-LISTINGS]` (nothing to list until MCP is live) and
+  **Web Bot Auth / L3** (strengthening only procedurally this watch; still useful only once there's an MCP
+  surface + agent traffic) stay parked. Registry governance maturity (durability guarantees) still not
+  re-confirmed — a reason not to rush `[AGENT-DIRECTORY-LISTINGS]` even after a surface exists.
+
+🔴 **Live caveat (still carried on the board):** the `ai-agent.json` L1 commitment (§2/§5/§9) remains the
+*losing* horse — this watch **widened** the gap, did not close it. It stays on-record as our stated bet
+until re-pinned (tracked in `[AGENT-INITIATIVE]`); must not be inherited silently into any `[AGENT-PROFILE]`
+work. **Conv-065 disposition: held — not acting yet** (operator's ~20–30-conv horizon, ~Conv 75–85);
+machinery re-weighs next at **Conv 75**.
 
 ### Conv 055 — `[watch-driven assessment, Conv 055]`
 
