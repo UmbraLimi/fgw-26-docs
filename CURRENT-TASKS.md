@@ -200,9 +200,20 @@ changes — buildable **dark**, independent of the launch gate. Spec:
   "GUIDE"; **article** = silver + "ARTICLE"; **post** = white + channel ("X"/"LINKEDIN"). Label
   small/legible/muted (CC's call on size/colour). 🔴 **White post-bar needs a theme-aware keyline** so it
   stays visible on a light-theme card (white-on-white otherwise). AA both themes.
-❓ **Open:** whether `/guides` keeps a small (non-paginated, non-punting) "latest writing" teaser or is
-cornerstones + diagram only. 🔴 Build dark; part of the combined library launch (gated on the first
-article — see `[CONTENT-LIBRARY]`).
+🏗️ **BUILT Conv 066 (dark) — all card-visual spec done + browser-verified both themes.** `Card.astro` gained
+`size` ("sm"/"lg"), `edgeLabel`, `edgeKeyline`; global.css got `.card-sm` (10rem floor), `.card-edge-label`
+(rotated label in the 24px rail), `.card-keyline`, and `--bar-article` (silver) / `--bar-post` (white)
+tokens. `/library` → small cards, image-optional thumbnails (square treatment; only the 3 guides carry one),
+responsive 1→2→3→4 grid, per-type bars + labels (GUIDE/ARTICLE/LINKEDIN/X), type moved off the eyebrow onto
+the edge label. `/guides` hub → large cards gained the "GUIDE" label (triptych + long descriptions intact).
+Typecheck + build clean; dark + light verified via Chrome.
+⚠️ **Caveat (operator's eye): the white POST bar is near-invisible in LIGHT theme** (white-on-cream) even
+with the strengthened `--faint` keyline — it reads boldly in dark theme, and the vertical "X"/"LINKEDIN"
+label carries the type in both. This is inherent to the operator-chosen "white"; options if it matters:
+keep white (label-carried), use a visible light-grey for posts, or drop the post bar and rely on the label.
+❓ **Open (unchanged):** whether `/guides` keeps a small (non-paginated, non-punting) "latest writing" teaser
+or is cornerstones + diagram only. 🔴 Dark; part of the combined library launch (gated on the first article —
+see `[CONTENT-LIBRARY]`).
 
 ### [LIBRARY-BROWSE] · promoted Conv 065 · /library browse features (pagination · search · sort · tags)
 The non-card `/library` browse features, on the unified `contentBase` schema (incl. `tags`). Buildable
