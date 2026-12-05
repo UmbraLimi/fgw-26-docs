@@ -8,6 +8,32 @@ open the cited entry here. Full format: `reference/CONV-FORMAT.md`.
 
 ---
 
+## Conv 066
+
+### DEC-066-2 — The home "latest" section is an operator-curated stored selection (via `/r-home-latest`), not auto-ranked
+**Decision:** The home-page "Latest" section shows a **stored 2-item selection** (`fgw-26/src/data/home-latest.json`)
+that changes **only** when the operator runs the new **`/r-home-latest`** skill — never auto-recomputed at
+build. The skill computes the 2 latest dated pieces (posts + articles by `pubDate`) and then lets the operator
+optionally swap one for a guide (which slot / which guide). The section renders the selection as shared small
+cards, gated behind `LIBRARY_LIVE`.
+**Rationale:** dissolves the undated-guide ranking problem — guides carry no date (`DEC-043-3`) so they can't
+sort by recency; operator curation sidesteps auto-ranking entirely and keeps the home selection deliberate.
+Alternatives that lost: auto-rank by date with guides excluded (drops guides, which the operator wanted
+available), or auto-rank giving guides a proxy sort key (mixes undated guides into a recency sort — brittle).
+**Consequences:** new `/r-home-latest` skill + `home-latest.json` + a gated home section; a shared
+`ContentCard` + `lib/contentCard.ts` extracted (so home and `/library` share one card look — `/library`
+refactored onto them). Built dark Conv 066; part of the combined-launch payload. `[HOME-LATEST]` board row.
+
+### DEC-066-1 — `/guides` is cornerstones + diagram only; the "latest content" idea moves to the home page
+**Decision:** The `/guides` hub is the three cornerstone guides + the pillar diagram **only** — **no** "latest
+writing" teaser (resolves the `[LIBRARY-CARDS]` open question). The "show recent content" idea relocates to a
+new home-page "Latest" section. The new cards' **white post-bar is accepted as-is** (near-invisible in light
+theme, bold in dark; the vertical channel label carries the type).
+**Rationale:** the pillar hub is a curated door, not an activity feed; a recency teaser belongs where a reader
+lands (home). Alternative that lost: keep a small non-punting "latest writing" teaser on `/guides`.
+**Consequences:** `/guides` stays cornerstones + diagram; the dropped teaser's job → `[HOME-LATEST]` (see
+`DEC-066-2`); `/guides` hub cards still gain the "GUIDE" edge label from the card redesign.
+
 ## Conv 065
 
 ### DEC-065-3 — Library card + browse design; split the build into `[LIBRARY-CARDS]` + `[LIBRARY-BROWSE]`

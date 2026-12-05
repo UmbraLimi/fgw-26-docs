@@ -606,6 +606,16 @@ _None._
 
 ## ✅ Completed (tags — full records in commits / `DECISIONS.md` / `docs/convs/`)
 
+- **Conv 066:** **`[LIBRARY-CARDS]` + `[HOME-LATEST]` built (dark).** **Card redesign:** a small-card `Card`
+  variant (10rem floor), rotated left-edge **type-labels** (GUIDE/ARTICLE/LINKEDIN/X) in the 24px rail + per-
+  type **bars** (pillar / silver / white+keyline), **image-optional** thumbnails (square treatment, guides
+  only today), responsive `/library` grid 1→2→3→4; `/guides` hub large cards gained "GUIDE" (triptych intact).
+  **Home "Latest" section** ("Fresh from the library", gated `LIBRARY_LIVE||DEV`) + the **`/r-home-latest`**
+  skill (operator-curated 2-item selection → `src/data/home-latest.json`, never auto-recomputed) + a **shared
+  `ContentCard` / `lib/contentCard.ts`** (library refactored onto it; 6 cards re-verified). White post-bar
+  accepted as-is (label carries the type); `/guides` teaser dropped → home. All dark (combined-launch payload);
+  typecheck+build clean, Chrome-verified both themes. `DEC-066-1..2`. (Also fixed a 👉👉👉/A-B-guard gap noted
+  by the operator; the hook keys off the anchor so an anchorless "or" question slips it — offered to patch.)
 - **Conv 065:** **Agent-discovery watch** (Conv-065 snapshot + §10 assessment; disposition held, next watch
   Conv 75). **Content-schema unification** — unified guides/blog/posts on a shared `contentBase` (two-tier
   `shortDescription`/`longDescription` + SEO `snippet`, `images`-ref `image`, `tags`; posts `pillar`→`tags`;

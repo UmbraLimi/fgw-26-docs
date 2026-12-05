@@ -2,9 +2,24 @@
 
 🔴 **Generated — do not edit.** A deterministic projection of `DECISIONS.md`: each entry's heading + its `Decision:` gist (tombstones = heading only). Regenerate with `.claude/scripts/gen-decisions-digest.sh`; `/r-end` refreshes it when `DECISIONS.md` changed. Load THIS file to scan for precedent, then open the cited `DEC-NNN-N` in `DECISIONS.md` for the full Decision/Rationale/Consequences.
 
-_As of 2026-12-04._
+_As of 2026-12-05._
 
 ---
+
+### DEC-066-2 — The home "latest" section is an operator-curated stored selection (via `/r-home-latest`), not auto-ranked
+
+The home-page "Latest" section shows a **stored 2-item selection** (`fgw-26/src/data/home-latest.json`)
+that changes **only** when the operator runs the new **`/r-home-latest`** skill — never auto-recomputed at
+build. The skill computes the 2 latest dated pieces (posts + articles by `pubDate`) and then lets the operator
+optionally swap one for a guide (which slot / which guide). The section renders the selection as shared small
+cards, gated behind `LIBRARY_LIVE`.
+
+### DEC-066-1 — `/guides` is cornerstones + diagram only; the "latest content" idea moves to the home page
+
+The `/guides` hub is the three cornerstone guides + the pillar diagram **only** — **no** "latest
+writing" teaser (resolves the `[LIBRARY-CARDS]` open question). The "show recent content" idea relocates to a
+new home-page "Latest" section. The new cards' **white post-bar is accepted as-is** (near-invisible in light
+theme, bold in dark; the vertical channel label carries the type).
 
 ### DEC-065-3 — Library card + browse design; split the build into `[LIBRARY-CARDS]` + `[LIBRARY-BROWSE]`
 

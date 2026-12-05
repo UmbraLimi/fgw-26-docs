@@ -1,29 +1,28 @@
-**Conv:** 065 ended · **Machine:** MacMiniM4Pro · **Branch:** docs: `main`, code: `main`
+**Conv:** 066 ended · **Machine:** MacMiniM4Pro · **Branch:** docs: `main`, code: `main`
 
 ## Where we left off
 
-Conv 065 ran the DUE agent-discovery watch (held, next Conv 75), then turned — operator-led — into a full
-**content-schema unification**: guides/blog/posts now extend a shared `contentBase` with **two-tier
-descriptions** (`shortDescription` for small cards, `longDescription` for large, `snippet` for SEO), a
-signature `image` ref, and `tags`; posts dropped the loose `pillar` for `tags`. Migrated + shipped **dark**,
-verified (`cc4b5e0`; `DEC-065-1`). The library **launch-gate VOICE review is complete** (all provisional
-`/library` copy ruled; lede/meta → "guide, article, and social post"). The library launch was **re-gated on
-the first blog article** — `LIBRARY_LIVE` + `WRITING_LIVE` now flip **together** (`DEC-065-2`), so
-`[WRITING-BUILDOUT]` is the gating task. The card system was fully specified and split into two new Ordered
-rows: **`[LIBRARY-CARDS]`** (the next-conv card redesign) + **`[LIBRARY-BROWSE]`** (pagination @10 / search /
-date-sort / tags facet), both post-launch on the clean schema (`DEC-065-3`).
+Conv 066 was the build conv for the Conv-065 card design. **`[LIBRARY-CARDS]` built (dark):** a small-card
+`Card` variant + per-type left-edge bars & rotated type-labels (GUIDE/ARTICLE/LINKEDIN/X), image-optional
+thumbnails, responsive `/library` grid (1→2→3→4); `/guides` hub cards gained "GUIDE". **`[HOME-LATEST]`
+built (dark):** the **`/r-home-latest`** skill (writes an operator-curated 2-item selection to
+`src/data/home-latest.json`), a gated home "Latest" section, and a **shared `ContentCard` / `lib/contentCard.ts`**
+(`/library` refactored onto it). Resolutions: `/guides` = cornerstones + diagram only (teaser → home,
+`DEC-066-1`); white post-bar accepted as-is; home "latest" is skill-curated, not auto-ranked (`DEC-066-2`).
+Everything is **dark / unpublished** — per the operator, nothing deploys until the first blog article, when
+the whole accumulated payload (schema unify + cards + home-latest + the eyebrow) ships together with a GSC pass.
 
 ## Next action
 
-**`[LIBRARY-CARDS]`** — the operator's named next-conv build. The card redesign, buildable **dark** on the
-unified schema: two formats (`/library` small, `/guides` large), image-optional cards, library grid
-1→2→3→4 responsive (guides stays 3-up), the left-edge colour bar + vertical type-label (guide="GUIDE",
-article=silver/"ARTICLE", post=white/channel + a theme-aware keyline), and the ~10rem small-card min-depth.
-Full spec in the `[LIBRARY-CARDS]` board row.
+**Write the first blog article (`[WRITING-BUILDOUT]`)** — it is the single thing gating the **entire combined
+launch**. The library, the cards, the home "latest" section, and the schema are all built and waiting; the
+only blocker between here and going live is that first real article (CHANNELS pillars → CC drafts → operator
+approves). A full content effort.
 
-Reason: the operator explicitly said the card changes are next-conv work. Note the **actual launch** is gated
-on writing the **first blog article** (`[WRITING-BUILDOUT]`) — that's the content effort standing between
-here and the combined library+writing launch, separate from the card build.
+Reason: with Conv 066 the build side of the library is essentially done; the launch is now purely
+content-gated. Two lighter alternatives if preferred: the operator can **run `/r-home-latest`** to set the
+real home selection (quick), and **`[LIBRARY-BROWSE]`** (pagination @10 / search / date-sort / tags facet) is
+the remaining self-contained library build, buildable dark.
 
 **Cadence:** `[GOOGLE-SERVICES]` GSC/GA4 sweep due ~Conv 68; `[AGENT-DISCOVERY-WATCH]` next Conv 75.
 
