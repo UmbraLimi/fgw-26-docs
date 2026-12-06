@@ -8,6 +8,23 @@ open the cited entry here. Full format: `reference/CONV-FORMAT.md`.
 
 ---
 
+## Conv 067
+
+### DEC-067-3 — Site North star recorded (why frasergorrie.com exists)
+**Decision:** The site's reason for being is captured as a governance touchstone: Fraser brings **ecology + software + business depth** and works **knowingly with AI**; the site's job is to make the big-picture question — *"how should I use AI in my business?"* — **concrete and decidable** for the reader. Recorded as a `## North star` rule in `CLAUDE.md` + a fuller `## North star` section in `reference/PERSONA.md` (with an augmentation-log entry).
+**Rationale:** the operator recognised a CC-assembled phrasing as the perfect summation of the site's purpose; pinning it makes it a durable check for every content + design decision. Alternative rejected: leaving it in conversation (it would be lost).
+**Consequences:** every content/design decision is now checked against it; CLAUDE.md carries the rule, PERSONA.md the exposition.
+
+### DEC-067-2 — The Planning guide co-gates the combined library launch
+**Decision:** Nothing pending deploys until **both** the first blog article (the r/K piece) **and** the **Planning** cornerstone guide are ready; it all ships in **one combined deploy**. The r/K article makes Planning + Steering co-equal pillars and forward-links all three pillar guides (Trust + Steering live; Planning not yet written), so Planning must be live at launch.
+**Rationale:** a promotable article whose planning-axis forward-link dead-ends would leak the funnel. Alternatives rejected: **A** write+publish Planning first (delays the article the operator wanted to start now); **C-plain** article now with Planning as a later fast-follow and a soft link (leaves a live dead-end link). Chosen: article now, Planning in the same combined launch (operator: "launch … must now also wait for the Planning guide").
+**Consequences:** `[GUIDE-PLANNING]` promoted to a launch gate; `[CONTENT-LIBRARY]` + `[WRITING-BUILDOUT]` rows updated; the combined-launch payload = schema unify + cards + home-latest + eyebrow + first article + Planning guide.
+
+### DEC-067-1 — Two creation approaches documented in GUIDE-CREATE.md
+**Decision:** `GUIDE-CREATE.md` names two valid paths into a first draft: **A) outline-led** (agree the arc, then prose it — sub-modes: CC-led default, and operator-led where the operator authors the outline stab and **take + outline are co-revised in one loop**) and **B) draft-led** (rough draft first, carve the outline out). First run of the operator-led sub-mode: the r/K article.
+**Rationale:** the operator-led outline-first sub-mode we actually ran differs from the doc's CC-led flow; both are legitimate and worth naming. Alternative rejected: treating the single CC-led outline→draft flow as the only path (it misdescribes how we work). Codified only after proving it on this article (the Conv-067 "use the live instance" call).
+**Consequences:** `GUIDE-CREATE.md` gains a "Two ways into the first draft" section; the approach is a per-piece choice.
+
 ## Conv 066
 
 ### DEC-066-2 — The home "latest" section is an operator-curated stored selection (via `/r-home-latest`), not auto-ranked

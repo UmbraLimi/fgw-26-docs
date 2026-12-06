@@ -15,6 +15,17 @@ sole editor, `DEC-024-1`).** CC applies each change to **both** this readable co
 source (the guide MDX in `fgw-26 src/content/` / the dossier). The `.scratch` copy is a working mirror
 (gitignored — regenerate from source if lost), not the durable record. (DEC at /r-end.)
 
+## Two ways into the first draft (Conv 067; `DEC` at /r-end)
+
+The pass below is written **outline-led**. Both approaches are valid — pick per the piece:
+
+- **A) Outline-led (architect).** Agree the arc/outline first, then write prose to it (the default below). Two sub-modes:
+  - *CC-led (doc default):* CC drafts the outline (step 3), operator approves, CC writes the draft from it.
+  - *Operator-led (first run: the r/K article, Conv 067):* the **operator authors the outline stab**, and **take + outline are co-revised together in one back-and-forth loop** (not the discrete sequential steps 2→3), with drafting gated on both converging. Then step 4 onward as written.
+- **B) Draft-led (sculptor).** Write a rough first draft on instinct, then **carve the outline out of it** — structure extracted/refined from the prose. Steps 5–6 (coordinate view → point-form skeleton) are the natural tooling. Use when the shape is easier found by writing than by planning.
+
+Both converge at step 4's output (a first draft with a body) and feed the same steps 5–6 and the `GUIDE-REVIEW` pass.
+
 ## The pass (in order)
 
 1. **Slot it.**

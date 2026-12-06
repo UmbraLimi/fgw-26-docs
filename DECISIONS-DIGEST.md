@@ -2,9 +2,21 @@
 
 🔴 **Generated — do not edit.** A deterministic projection of `DECISIONS.md`: each entry's heading + its `Decision:` gist (tombstones = heading only). Regenerate with `.claude/scripts/gen-decisions-digest.sh`; `/r-end` refreshes it when `DECISIONS.md` changed. Load THIS file to scan for precedent, then open the cited `DEC-NNN-N` in `DECISIONS.md` for the full Decision/Rationale/Consequences.
 
-_As of 2026-12-05._
+_As of 2026-12-06._
 
 ---
+
+### DEC-067-3 — Site North star recorded (why frasergorrie.com exists)
+
+The site's reason for being is captured as a governance touchstone: Fraser brings **ecology + software + business depth** and works **knowingly with AI**; the site's job is to make the big-picture question — *"how should I use AI in my business?"* — **concrete and decidable** for the reader. Recorded as a `## North star` rule in `CLAUDE.md` + a fuller `## North star` section in `reference/PERSONA.md` (with an augmentation-log entry).
+
+### DEC-067-2 — The Planning guide co-gates the combined library launch
+
+Nothing pending deploys until **both** the first blog article (the r/K piece) **and** the **Planning** cornerstone guide are ready; it all ships in **one combined deploy**. The r/K article makes Planning + Steering co-equal pillars and forward-links all three pillar guides (Trust + Steering live; Planning not yet written), so Planning must be live at launch.
+
+### DEC-067-1 — Two creation approaches documented in GUIDE-CREATE.md
+
+`GUIDE-CREATE.md` names two valid paths into a first draft: **A) outline-led** (agree the arc, then prose it — sub-modes: CC-led default, and operator-led where the operator authors the outline stab and **take + outline are co-revised in one loop**) and **B) draft-led** (rough draft first, carve the outline out). First run of the operator-led sub-mode: the r/K article.
 
 ### DEC-066-2 — The home "latest" section is an operator-curated stored selection (via `/r-home-latest`), not auto-ranked
 
