@@ -13,6 +13,13 @@ over-grew and needed hard rollbacks (SPT cut its CLAUDE.md 96%; its harness out-
 22:2). Process is a cost, not a virtue. Prune when this file passes ~120 lines. Before adding a rule,
 say what job it does.
 
+## North star
+🔴 **Why frasergorrie.com exists.** Fraser brings **ecology + software + business depth** and works
+**knowingly with AI**. The site's job is to make the big-picture question — *"how should I use AI in my
+business?"* — **concrete and decidable** for the reader. 🔴 **Every content + design decision is checked
+against this:** does it make that question concrete and decidable, from the ecology/software/business,
+knowing-AI stance? Fuller exposition in `reference/PERSONA.md`. (Conv 067, operator; `DEC` at /r-end.)
+
 ## References
 - 🔴 **Social-media + website content work consults `reference/PERSONA.md`** (who he is / how he thinks), **`reference/VOICE.md`** (how the copy sounds), **and `reference/CHANNELS.md`** (each channel's job + the funnel) — open all three before drafting. (`DEC-036-3`, Conv 036; `CHANNELS.md` added Conv 038, `DEC-038-N`.)
 - 🔴 **Em-dash sanity check before publishing any new content** — a website page, blog post, guide, or a LinkedIn/X post: before it goes live, scan the content and **surface every em-dash** for the operator to rule. Em-dashes aren't banned; they're surfaced for a conscious call (an em-dash can read as an AI tell, especially on social). Already-vetted existing copy stands. (Conv 038, `DEC-038-N`; retires the retroactive sweep and supersedes the earlier "no em-dashes on LinkedIn/X" rule.)

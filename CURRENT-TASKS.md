@@ -231,6 +231,52 @@ library launch (gated on the first article — see `[CONTENT-LIBRARY]`).
 
 ## 📋 Unordered
 
+### [WRITING-herring-or-whale] · added Conv 067 · (working) "Are you a herring or a whale?" — r/K "offspring" flagship article
+🎯 **The first blog article — co-gates the combined library launch with the Planning guide** (see `[WRITING-BUILDOUT]` / `[CONTENT-LIBRARY]`). Article track; dark behind `WRITING_LIVE`. Scaffolded Conv 067 via `/r-content` (graduated from the Unshaped r/K backlog idea).
+**Take:** Ecology's r/K selection is a lens for *what kind of thing* you build + sell with AI — a spectrum, not a binary. r end = many cheap offspring, most die (herring); K end = few, heavily tended (whale); between = mixed + normal (rabbit, turtle). AI collapsed the cost of *producing* offspring, so the r end is newly, seductively cheap — but cheap to make ≠ good ≠ fit. **Hinge: the differentiator is human EFFORT** (planning + steering + domain judgement/trust), the thing AI won't supply. Primary question **"what are your offspring?"**, close second **"how variable is your climate?"**. Fraser = one worked whale (custom software, few long-term clients, tended).
+**Emphasis (spine):** "What are your offspring?" first; climate variability just beneath; human effort throughout.
+**Outline (kept arc):** `.scratch/rk-article-shaping.md` (v3+, Conv 067) — 12 sections, 2 tables (§2 map, §5 four-strategy matrix), 2 diagrams (§7 2×2, §8 r→K row), §9 succession chart TBD. Graduates into the dossier at sign-off.
+**Dek:** "The way these animals invest in their young holds some surprising clues for building software with AI. The work is to identify your offspring, judge how changeable your climate is, and put your effort where it counts."
+**Decisions (piece-specific):**
+- Animals: herring (r) · rabbit (coloniser) · turtle (committed-then-abandoned) · whale (K); extremes herring↔whale, inner rabbit↔turtle; dandelion dropped (animals only).
+- Continuum retained, NO clustering-at-ends (Wikipedia-checked Conv 067); 2×2 (planning × steering) linearises to a r→K row of 4 regions.
+- Hinge = human effort, 3 efforts (planning/steering/judgement); judgement OFF the grid. Forward-links all 3 pillars: Trust (live) + Steering (live) + Planning (same launch).
+- Animals = strategy archetypes; businesses = case studies (one recognisable pattern each; Fraser = one whale among many).
+- Terminology climate (not weather); candor on r/K being dated = light touch. Title DEFERRED (slug `herring-or-whale` provisional, renameable while dark).
+- 🔴 Guardrail (hopper): keep ALL r/K-applied-to-humans material out (scientific racism). Image-via-AI-outlines would depart from COLOPHON (hopper).
+**Image — the 4-animal r→K row figure (departs from single-species colophon):** sourced PD engravings in `.scratch/` (viewed + PD-verified Conv 067), to crop to single figures + shared duotone:
+- herring — Bloch *Ichthyologie* pl.29 (c.1785–97, hand-col.) `rk-eng-herring-bloch-ichthyologie-pl29.jpg` (crop top fish)
+- rabbit — Buffon pl.XLIV "Le Riche" (*Lepus cuniculus*, hand-col.) `rk-eng-rabbit-iconographia-zoologica.jpg`
+- turtle — *Chelonia mydas*, Iconographia Zoologica (19thc, hand-col.) `rk-eng-seaturtle-iconographia-zoologica.jpg` (crop, drop inset)
+- whale — Lacépède pl.2 (1804, uncoloured) `rk-eng-whale-lacepede-1804-pl2-rightwhale.jpg` (crop bottom figure)
+- strategy caption under each cell; seahorse worked into §4; provenance → `provenance.json` when promoted.
+**Checklist** (snapshot of process docs, Conv 067 — `GUIDE-CREATE` creation → `COLOPHON` image → `GUIDE-REVIEW` finalize):
+- [x] Create-1 Slot (article → Steering primary; + Trust + Planning)
+- [x] Create-2 Take (Conv 067)
+- [x] Create-3 Outline + named emphasis (Conv 067, kept in `.scratch`)
+- [ ] Create-4 First draft from the outline ← **NEXT**
+- [ ] Create-5 Coordinate view (`.scratch/herring-or-whale-view.txt`)
+- [ ] Create-6 Point-form skeleton → operator augment → second draft
+- [ ] Image (`COLOPHON`) crop 4 engravings + shared duotone, build r→K row figure, provenance.json, wire `image`
+- [ ] Review-1 Coordinate-view redline (whole-draft-first)
+- [ ] Review-2 "It" pass
+- [ ] Review-3 Anecdote check
+- [~] Review-4 Glossary — **N/A (article)**
+- [ ] Review-5 Headings (each H2 a liftable question)
+- [ ] Review-6 Entity naming
+- [ ] Review-7 Conjunction audit (And/But/So)
+- [ ] Review-8 Metaphor audit
+- [ ] Review-9 Signature-phrase / AI-tell audit
+- [ ] Review-10 Pull quote
+- [ ] Review-11 Rendered read (browser)
+- [ ] Review-12 Em-dash sanity check
+- [ ] Review-13 Colophon selection + fitting (the row figure)
+- [ ] Review-14 Card + SEO/GEO snippet match
+- [ ] Review-15 Cross-linking (FAQ + the 3 pillar guides)
+- [ ] Review-16 Masking check (anecdotes not client-identifiable)
+- [ ] Review-17 Final whole-page review + declare final + graduate (→ dossier, 8-section)
+**Published:** — (dark; ships with the combined library launch).
+
 ### [HOME-LATEST] · promoted Conv 066 · home-page "latest content" section (skill-curated)
 A section on the LIVE home page showing **2** content pieces in the new **small-card format**
 (`[LIBRARY-CARDS]`). Operator direction Conv 066 — the dropped `/guides` teaser idea, relocated to home.
@@ -315,7 +361,12 @@ stream, dark behind `WRITING_LIVE`).
 LAUNCH with writing (operator, Conv 065; DEC at /r-end).** The operator will not go live until the first real
 article is written; at that point `LIBRARY_LIVE` + `WRITING_LIVE` flip **together** (library index + writing
 stream + the indexed first article), then deploy → mirror staging → GSC submit. So **`[WRITING-BUILDOUT]`
-(write the first article) is now the gating task** for the whole library launch. The `LIBRARY_LIVE` flip
+(write the first article) is now the gating task** for the whole library launch.
+🆕 **Conv 067 (operator): the PLANNING guide is now ALSO a launch gate — nothing pending deploys until BOTH
+the first article (`[WRITING-BUILDOUT]`) AND the Planning cornerstone (`[GUIDE-PLANNING]`) are ready; all
+ships in ONE combined deploy.** The r/K first article elevates Planning + Steering to **co-equal pillars**;
+Steering's guide is live but Planning's isn't, so Planning must be live at launch or the article's planning
+forward-link dead-ends. (DEC at /r-end.) The `LIBRARY_LIVE` flip
 (with a GSC/sitemap pass) is gated on:
 ✅ **(1) Pre-flip VOICE + em-dash review of ALL provisional on-site copy — DONE Conv 065** (operator ruled
 each; em-dash scan clean across all new copy). Settled copy below; the `/library` lede + meta were revised to
@@ -350,6 +401,10 @@ wanted later, add a cadence entry to the r-start mechanism (`DEC-035-4`).
 later" buildout it was at Conv 057: the operator will not launch the library until the first real article
 is written, and at that point `LIBRARY_LIVE` + `WRITING_LIVE` flip **together** (see `[CONTENT-LIBRARY]`
 launch gate). So writing the first article is the single thing standing between here and the combined launch.
+🆕 **Conv 067:** the first article is the **r/K "offspring" piece** — ecology's r/K-selection as a lens for
+building with AI, with **care** (the thing AI doesn't supply) decomposed into a **planning × steering 2×2**.
+It now **co-gates the launch with the Planning guide** (`[GUIDE-PLANNING]`): both must be ready, all deploys
+together (DEC at /r-end). Shaping in progress (take + outline, operator-led; Conv 067).
 Deferred by the **guides-only launch** (`DEC-056-3`, shipped Conv 057): the site went live with the 3
 cornerstone guides while the dated writing stream stays dark behind the **`WRITING_LIVE`** flag
 (`consts.ts`, default `false`). Covers:
@@ -483,8 +538,13 @@ you'll actually use; it stays partly unvoiced even to you and surfaces as you bu
 that") — the skill is **recognition, not articulation**. **Seeds** already in the Steering draft (the
 notebook, "sits wrong with you") belong here. Steering **foreshadows** it (the "Don't I just need a
 better plan?" section, `DEC-045-3`). 🔗 **On ship:** wire the forward-link from Steering's planning
-paragraph to this guide. Part of the `[SITE-CONTENT-HOME]` content set — same dark/draft → flip gating +
-`[PROD-DEPLOY-BAN]`.
+paragraph to this guide.
+🆕 **Conv 067 (operator): now a LAUNCH GATE** — promoted from "someday." The r/K first article
+(`[WRITING-BUILDOUT]`) makes Planning a **co-equal pillar with Steering**, so the Planning cornerstone must be
+**live at the combined launch** or the article's planning forward-link dead-ends. Nothing pending deploys
+until Planning AND the first article are both ready; all ships together (DEC at /r-end). Also wire the r/K
+article's planning-axis link to this guide on ship. (Supersedes the stale `[SITE-CONTENT-HOME]` /
+`[PROD-DEPLOY-BAN]` gating note — both retired.)
 
 ### [PILLAR-ROADMAP] · promoted Conv 047 · the evergreen guide-pillar pipeline (guide = pillar, `DEC-047-6`)
 The pipeline of cornerstone **guide-pillars** beyond the first three (Trusting ✅ dossier, Steering ✅

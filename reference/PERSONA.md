@@ -8,6 +8,28 @@
 > **Sources.** Operator (direct, Conv 036) · the site's About / History / `llms.txt` · `VOICE.md` ·
 > Fraser's own LinkedIn comments. Where a trait is the operator's own words this conv, it is load-bearing.
 
+## North star — why the site exists
+
+🔴 **The site's reason for being (operator's words, Conv 067 — load-bearing).** Fraser brings **ecology +
+software + business depth** and works **knowingly with AI**. The site's job is to make the big-picture
+question — *"how should I use AI in my business?"* — **concrete and decidable** for the reader. This is the
+touchstone every content + design decision is checked against (mirrored as a rule in `CLAUDE.md`).
+
+What each leg contributes:
+- **Ecology / science** — the marine-biology, measure-test-decide mind (see "Science-trained thinker"): he
+  reasons about software and AI as *complex systems* and reaches for ecological models (e.g. r/K selection)
+  to make AI-in-business choices legible. The ecology lens is a genuine differentiator, not decoration.
+- **Software** — 40+ years building real apps for real clients: the seasoned judgement of what to build,
+  what to refuse, when something isn't right yet (see "Judgement is the throughline").
+- **Business** — he speaks to *buyers* (owners/operators commissioning AI-built software), framing every
+  question in their terms and stakes, not a builder's (see "Audience").
+- **Knowingly with AI** — neither hype nor fear: wonder validated, unease named, and the human skill of
+  *steering* the tool to build what you mean (see "a worthy companion to AI"). He works *with* AI
+  deliberately, and teaches the reader to do the same.
+
+🔑 **"Concrete and decidable"** is the payoff: the site doesn't just explain AI, it leaves the reader able
+to *decide* the next move (build-your-own vs. bring-someone-in, trust-or-not, plan-and-steer).
+
 ## Core stance
 
 - **Seasoned — 40+ years — but subtle about it.** State the experience *once*, in its place; never
@@ -154,3 +176,7 @@
   with AI themselves, so the concept line is blurred; coder *jargon* (e.g. "logging") is the real tell.
   Drove the Trust guide P7S3 reframe (cut "logs them for future work"; kept the plain outcome) and a second
   `for-builders-tidbits.md` entry.
+- **Conv 067** — added the **North star** (the site's reason for being): ecology + software + business
+  depth, working knowingly with AI, to make *"how should I use AI in my business?"* **concrete and
+  decidable**. The operator's own words this conv (load-bearing), assembled from the r/K first-article
+  framing discussion; mirrored as a rule in `CLAUDE.md`. `DEC` at /r-end.

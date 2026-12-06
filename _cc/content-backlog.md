@@ -17,7 +17,7 @@
 ## 🧩 Unshaped (to shape + order together)
 > Raw intake — track / primary / order undecided until we discuss. Nothing here is ordered yet.
 
-- **r/K selection applied to building software** — ecology's **r-strategy** (many cheap bets, little invested per one, most discarded) vs **K-strategy** (few, heavily-invested, nurtured) as a lens on *how* to build and ship software — spray-and-prune vs commit-and-tend. *Candidate tracks (undecided):* X / LinkedIn / blog article. *Image concept:* one split image — **whale + single calf** (K) on one side, **dandelion seed head** (r) on the other, each with its own backdrop, sides **labelled r / K**, a **slanted line** between. (src: Conv 061, operator)
+_(none currently — the r/K idea graduated to a dossier as the `herring-or-whale` article, Conv 067)_
 
 ## X  ·  X-native, ~monthly→biweekly (40-years Judgement thread; `CHANNELS.md` §X)
 > X originates its own personality / POV posts — not LinkedIn adaptations. The well: grounded stories,
@@ -40,4 +40,6 @@ _(no ideas captured yet — jot Judgement-thread seeds here as they arise)_
 7. **Rewriting** — knowing when to rewrite what you've already built. (src: `[PILLAR-ROADMAP]`)
 
 ## Articles  ·  dated writing stream (`WRITING_LIVE` dark)
-_(none yet — the writing stream is gated behind `WRITING_LIVE`; see `[WRITING-BUILDOUT]`)_
+> The r/K "offspring" flagship article is in **drafting** (graduates to a dossier via `/r-content`; see `[WRITING-BUILDOUT]`). Ideas below are future articles.
+
+- **Per-strategy deep-dives (a series, spun off the r/K flagship)** — one article per animal strategy (**herring / rabbit / turtle / whale**), going deep into the *many* business patterns that live each strategy. The flagship names one recognisable pattern per animal; these explore the rest. (src: Conv 067, operator)
