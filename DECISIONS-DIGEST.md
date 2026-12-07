@@ -6,6 +6,26 @@ _As of 2026-12-06._
 
 ---
 
+### DEC-068-5 — GSC request-indexing quota-push each sweep; skip zero-impact `/record` pages
+
+Each `[GOOGLE-SERVICES]` sweep spends the ~10/day URL-inspection request-indexing quota on still-unindexed submitted pages; at a deploy, new URLs (next: the r/K article + Planning guide) take priority. This sweep pushed `/history/` + the 7 `/work` case pages but **skipped the 5 `/work/{slug}/record` pages** (GA4 showed them ~zero traffic/impact).
+
+### DEC-068-4 — GA4 bot-skepticism re-weight + one-sweep probation
+
+GA4 raw Users/Views are treated as unreliable at this traffic scale. The impact report **leads with GSC (bot-free) + actual inbound contacts**; GA4 reports only bot-resistant metrics (engaged sessions, engagement rate, key events), geo-filtered, with raw Users/Views as a one-line caveat. GA4 is on **one-sweep probation**: if the Conv-068 internal-traffic fix doesn't visibly clean the data next sweep (dark-page views stop, views/user ratios normalise), GA4 drops to a single line.
+
+### DEC-068-3 — Next-sweep mini-tasks carried in the task row itself
+
+Each `[GOOGLE-SERVICES]` run's "potential next steps" become **carry-forward mini-tasks** stored in a checklist block at the **top of the `[GOOGLE-SERVICES]` board row**; each run does them first, then rewrites the block with its own next-steps.
+
+### DEC-068-2 — Standing summary-of-changes report shape for the sweep
+
+Every `[GOOGLE-SERVICES]` run emits a **summary-of-changes** report with four sections — **GSC · GA4 · LinkedIn · X** — each = *what changed since last run* + *potential next steps*. The GA4 section additionally carries each run: (a) site-impact summary, (b) traffic by country, (c) the `/work` → `/work/{slug}` → `/work/{slug}/record` click-through funnel.
+
+### DEC-068-1 — GA4 internal-traffic exclusion fixed + published (refines `DEC-063-1`'s IP match)
+
+The operator's-own-traffic GA4 exclusion is made **actually live**: the internal-traffic rule (unpublished since Conv 063) is **published as Tag Manager Version 2**, with IPv4 broadened from `/32` to **`99.236.63.0/24`** and the IPv6 `/64` condition **dropped**.
+
 ### DEC-067-3 — Site North star recorded (why frasergorrie.com exists)
 
 The site's reason for being is captured as a governance touchstone: Fraser brings **ecology + software + business depth** and works **knowingly with AI**; the site's job is to make the big-picture question — *"how should I use AI in my business?"* — **concrete and decidable** for the reader. Recorded as a `## North star` rule in `CLAUDE.md` + a fuller `## North star` section in `reference/PERSONA.md` (with an augmentation-log entry).

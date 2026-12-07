@@ -126,17 +126,20 @@ the Conv-063 hopper item. (Investigation ran Conv 063 — findings below.)
   Streams → Configure tag → Define internal traffic; then Admin → Data filters → Internal Traffic → Active)
   — the clean GA-blessed exclusion. ⚠️ Active data filters drop data irreversibly + non-retroactively; set up
   deliberately. Dynamic home IP makes it fragile (may need the IP range or periodic update).
-- **✅ Set up Conv 063 (operator confirmed Hamilton = theirs):** created GA4 internal-traffic rule **"Operator
-  home (Hamilton) — Conv 063"** (traffic_type=internal) on the `frasergorrie.com` web stream, matching
-  **IPv4 `home-IPv4/32`** (exact) + **IPv6 `home-IPv6/64`** (home prefix, survives suffix
-  rotation; not broadened on IPv4 to avoid excluding other Hamilton visitors). The **Internal Traffic data
-  filter** (Operation: Exclude `traffic_type=internal`) was **activated Conv 063** (operator go-ahead) — state
-  now **Active**, so the operator's traffic is excluded from **all future** data. Non-retroactive: the polluted
-  Nov 5 – Dec 2 history (and everything before activation) stays polluted — read those via Active Users /
-  Engaged sessions, not Views.
-- 🔴 **Standing maintenance:** home IP is assumed **dynamic** → re-verify `home-IPv4` at each
-  `[GOOGLE-SERVICES]` sweep; if it moved, update the rule (the IPv6 `/64` is more stable). Past/polluted
-  windows stay polluted — read them via Active Users / Engaged sessions, not Views.
+- **⚠️ Set up Conv 063 but NOT actually live until Conv 068 (corrected Conv 068):** created the GA4
+  internal-traffic rule **"Operator home (Hamilton) — Conv 063"** (traffic_type=internal) matching **IPv4
+  `/32`** (exact) + **IPv6 `/64`**, and set the **Internal Traffic data filter** (Exclude
+  `traffic_type=internal`) **Active**. 🔴 **But the RULE was never published** — it sat as an unsubmitted Tag
+  Manager workspace draft (the live container was "Version 1 — Empty Container"), so **no traffic was ever
+  tagged `internal` and the Active filter excluded nothing from Conv 063 → Conv 068.** The Conv-063 claim
+  "excluded from all future data" was therefore premature/false. Compounding it, the `/32` IPv4 had drifted
+  (`…176`→`…106`) and the network presents **no IPv6** (so GA matched only the stale IPv4). **Discovered + fixed
+  Conv 068** (`DEC-068-1`): IPv4 broadened to **`99.236.63.0/24`**, dead IPv6 `/64` dropped, workspace
+  **published as Version 2 (live)**. Exclusion works **future-only from Conv 068**; everything before Conv 068
+  (incl. Nov 5 – Dec 2) stays polluted — read via Active Users / Engaged sessions, not Views.
+- 🔴 **Standing maintenance:** home IP is assumed **dynamic** → re-verify the `/24` still contains
+  `home-IPv4` at each `[GOOGLE-SERVICES]` sweep; republish the Tag Manager workspace if it moved. (No IPv6 on
+  this network, so the IPv4 is the only matcher.) Past/polluted windows stay polluted.
 
 ## Rollup — published pieces
 

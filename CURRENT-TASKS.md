@@ -52,7 +52,7 @@ is **live**, not what is finished.
 re-crawl; confirmed verified ownership / valid robots / HTTPS / **no manual actions** / AI "Include";
 linked **GA4 ↔ Search Console**. Two owners (`EsoxAmericanusVermiculatus` + Fraser) + their two DNS
 verification tokens confirmed legit by the operator — left untouched.
-🔁 **Standing check — every 9 convs (changed Conv 050 from every-3; Conv-59 check done → next Conv 68; Conv-50 skipped):** review Search Console for (a) any new
+🔁 **Standing check — every 9 convs (changed Conv 050 from every-3; Conv-68 check done → next Conv 77; Conv-50 skipped):** review Search Console for (a) any new
 concerns/errors raised, and (b) how far the crawl/indexing of the 22 URLs has progressed. Keep this row
 open; CC drives via Chrome with the operator's GSC session. ⏰ Surfaced automatically at `/r-start` by the
 cadence mechanism (`DEC-035-4`, built Conv 035).
@@ -136,6 +136,19 @@ robots.txt" or dropped). **Indexing progress verified live (aggregate was stale 
 `/guides/is-your-ai-built-software-sound/` both now **indexed** — the Conv-59 request-index batch **took**
 (both were undiscovered/"unknown to Google" at Conv 59). Did NOT re-push the remaining discovered-not-crawled
 work pages this check (out-of-cadence focus was the 4xx).
+✅ **Conv 68 check (cadence) — filtered to submitted pages:** health all clean (manual actions none, security
+none, HTTPS 6/6 no 90-day issues, sitemap `sitemap-index.xml` Success, last read **Dec 3**, **26 discovered**
+(was 22 — the 4 guide URLs picked up)). **Indexing climbed: 9/22 submitted indexed (was 8 at Conv 59),
+crawled-not-indexed now 0.** Indexed 9: `/` (Nov 27), `/method/` (Nov 27), `/testimonials/` (Nov 25),
+`/contact/`, **`/faq/` (NEW)**, `/privacy/` (Nov 24), `/work/` (Nov 19), `/phases/`, `/about/` (Nov 16).
+13 still discovered-never-crawled: `/history/` + all 12 work pages. **Follow-ups cleared:** 4 guide URLs all
+**indexed** (Conv-59 batch took, verified by inspection); `/faq/` indexed; Conv-60 `/` + `/testimonials/`
+re-crawls landed (Nov 27 / Nov 25). `/history/` push did NOT take → re-pushed this conv. `/api/contact` 4xx:
+live test confirms robots now blocks it (fix live); GSC issue still validation "Started" → re-check next sweep.
+**Actions this check:** request-indexed `/history/` + the **7 case pages** (skipped the 5 `/record` pages per
+operator — zero traffic/impact; `DEC-068-5`). **GA4 side:** found the Conv-063 internal-traffic exclusion was
+never live (empty container) → fixed + published Version 2 (`/24`), `DEC-068-1`; GA4 on one-sweep probation
+(`DEC-068-4`). Next cadence ~Conv 77.
 🔁 **Request-indexing log (operator-directed Conv 044 — track each push + whether it took):** manual
 URL-Inspection → Request indexing pushes a URL into a priority crawl queue (quota ~10/day; re-submitting
 doesn't change queue position). **At every future check, verify whether the pages below actually got
@@ -166,6 +179,12 @@ crawled/indexed after their request — that's how we judge if the push worked.*
   a **Last-crawled on/after Nov 25** (i.e. the re-crawl of the changed content happened). Low-stakes — the
   pages were already indexed; this only freshens them. No crawl by Conv 68 = re-request, but not a failure to
   chase (unchanged-looking pages get a slow re-crawl regardless).
+- **2026-12-06 (Conv 068) — backlog push (operator `DEC-068-5`):** request-indexed **8 URLs** (live-test-green
+  first, all accepted): `/history/` + the 7 case pages (`/work/` `discover-jesus`, `discover-the-ub`,
+  `learning-marketplace`, `personal-productivity-app`, `redline`, `this-site`, `translation-platform`). The 5
+  `/record` pages were deliberately **skipped** (GA4 showed ~zero traffic/impact). ⬜ **Conv-77 follow-up:**
+  verify all 8 crawled + indexed (~1-day lever); any still Last-crawled N/A = push failed → re-try. (Note:
+  `/history/` was also request-indexed Conv 059 and did not take — this is its retry.)
 ⚠️ **Gotcha (Conv 044, resolved in-session):** Request-indexing runs a live fetch first; it can flake with
 **"Page fetch — Failed: Server connection error" → request rejected** even when the page is perfectly
 healthy (verified `/method/` served HTTP 200 / 20KB via curl at the same moment; recurred Conv 59 on a
@@ -397,7 +416,7 @@ back-link to `/library` + carry a `/library` JSON-LD section, so flipping `WRITI
 live pages at a dark library. Never flip `WRITING_LIVE` ahead of `LIBRARY_LIVE`.
 
 ### [CONTENT-ANALYTICS] · added Conv 058 · standing content-outcomes monitor (posts + articles/guides)
-🔁 **Standing cadence — the GSC sweep (`[GOOGLE-SERVICES]`; next Conv 68) is the batch moment; captures are
+🔁 **Standing cadence — the GSC sweep (`[GOOGLE-SERVICES]`; next Conv 77) is the batch moment; captures are
 driven by per-post dated markers (per-channel wall-clock horizons, operator-ruled Conv 059 — LinkedIn ~2wk /
 X ~48h).** A content-outcomes pass: update each **due** post's / article's **Outcomes** + the rollup (`_cc/content-analytics.md`).
 **Method + capture set:** `_cc/content-analytics.md`. Qualitative-first (CHANNELS "Measurement"); **likes/

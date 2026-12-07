@@ -8,6 +8,33 @@ open the cited entry here. Full format: `reference/CONV-FORMAT.md`.
 
 ---
 
+## Conv 068
+
+### DEC-068-5 — GSC request-indexing quota-push each sweep; skip zero-impact `/record` pages
+**Decision:** Each `[GOOGLE-SERVICES]` sweep spends the ~10/day URL-inspection request-indexing quota on still-unindexed submitted pages; at a deploy, new URLs (next: the r/K article + Planning guide) take priority. This sweep pushed `/history/` + the 7 `/work` case pages but **skipped the 5 `/work/{slug}/record` pages** (GA4 showed them ~zero traffic/impact).
+**Rationale:** the lever gets a page crawled+indexed in ~1 day on this site, the backlog is cheap to clear, and quota resets daily so it never blocks a later deploy push. Skipping `/record`: the same-sweep GA4 finding that those pages get ~zero traffic made spending quota on them unjustified. Operator chose **B** over **A** (push all 12) and **C** (hold all).
+**Consequences:** a standing sweep mini-task; next sweep (~Conv 77) verifies the 8 pushes took.
+
+### DEC-068-4 — GA4 bot-skepticism re-weight + one-sweep probation
+**Decision:** GA4 raw Users/Views are treated as unreliable at this traffic scale. The impact report **leads with GSC (bot-free) + actual inbound contacts**; GA4 reports only bot-resistant metrics (engaged sessions, engagement rate, key events), geo-filtered, with raw Users/Views as a one-line caveat. GA4 is on **one-sweep probation**: if the Conv-068 internal-traffic fix doesn't visibly clean the data next sweep (dark-page views stop, views/user ratios normalise), GA4 drops to a single line.
+**Rationale:** operator skepticism — "if we can't filter bots, little point in GA4" (≈half of web traffic is automated). GA4 already excludes *known* crawlers; the residual is JS-executing bots plus (until Conv 068) the operator's own traffic. Alternatives: **A** reweight-only (chosen, combined); **C** drop GA4 entirely (rejected as premature — give the fix a sweep to prove out).
+**Consequences:** the report shape (`DEC-068-2`) carries the reweight; a probation mini-task decides GA4's fate next sweep; a contact-form key event noted as the truest inbound signal (currently 0 key events).
+
+### DEC-068-3 — Next-sweep mini-tasks carried in the task row itself
+**Decision:** Each `[GOOGLE-SERVICES]` run's "potential next steps" become **carry-forward mini-tasks** stored in a checklist block at the **top of the `[GOOGLE-SERVICES]` board row**; each run does them first, then rewrites the block with its own next-steps.
+**Rationale:** keeps the follow-ups *with* the task (operator's instinct) so `/r-start` surfaces them at the row; avoids burying them. Alternative rejected: tracking them in `_cc/content-analytics.md` (less visible at sweep time).
+**Consequences:** the row carries a live mini-task block; `DEC-068-2`'s next-steps feed it.
+
+### DEC-068-2 — Standing summary-of-changes report shape for the sweep
+**Decision:** Every `[GOOGLE-SERVICES]` run emits a **summary-of-changes** report with four sections — **GSC · GA4 · LinkedIn · X** — each = *what changed since last run* + *potential next steps*. The GA4 section additionally carries each run: (a) site-impact summary, (b) traffic by country, (c) the `/work` → `/work/{slug}` → `/work/{slug}/record` click-through funnel.
+**Rationale:** operator wants change-over-time tracking + actionable per-channel next steps. Requires keeping each run's numbers (post dossiers + rollup + the row's check log) as the diff baseline. Alternative rejected: ad-hoc per-run reporting (no change tracking).
+**Consequences:** future sweeps follow this shape; next-steps become mini-tasks (`DEC-068-3`); emphasis reweighted by `DEC-068-4`.
+
+### DEC-068-1 — GA4 internal-traffic exclusion fixed + published (refines `DEC-063-1`'s IP match)
+**Decision:** The operator's-own-traffic GA4 exclusion is made **actually live**: the internal-traffic rule (unpublished since Conv 063) is **published as Tag Manager Version 2**, with IPv4 broadened from `/32` to **`99.236.63.0/24`** and the IPv6 `/64` condition **dropped**.
+**Rationale:** the Conv-063 rule was **never published** (the live container was an "Empty Container"), so nothing was excluded Conv 063 → 068; compounding it, the `/32` IPv4 had drifted (`…176`→`…106`) and this network presents **no IPv6** (so the `/64` never matched). The `/24` survives dynamic-IP drift within the ISP subnet — operator chose **B** over **A** (exact `/32`, re-fix every sweep); the dropped IPv6 was dead weight. Refines `DEC-063-1`'s IP-matching specifics (its core decision — exclude operator traffic + fold GA4 into the sweep — stands) and corrects its premature "future data clean" consequence (clean only **from Conv 068**).
+**Consequences:** operator traffic excluded **future-only from Conv 068** (non-retroactive; pre-068 windows stay polluted — read via Active Users / Engaged sessions); standing maintenance = re-verify the `/24` still contains the home IP each sweep + republish if it moved; `_cc/content-analytics.md` corrected.
+
 ## Conv 067
 
 ### DEC-067-3 — Site North star recorded (why frasergorrie.com exists)
