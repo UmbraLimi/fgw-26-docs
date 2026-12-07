@@ -116,6 +116,70 @@ departure; only approved ones land here. (Mechanism set Conv 040.)
   - **"reach"** — not itself a tic (varied senses: *within reach* / *your reach* / *reach that bar*); watch
     **proximity clusters**, but the growth-throughline noun *"your reach"* is deliberate — keep.
 
+## Fraser's writing signatures — distilled from AI-free prose (operator samples, Conv 069)
+
+> Eight pre-AI pieces (seven emails across business / personal / delicate / first-contact registers + one
+> 2022 long-form public article) read for voice. Source corpus: `_cc/voice-samples.md`; full working
+> analysis: `_cc/voice-extraction.md`. These are the load-bearing, confirmed signatures — write to them,
+> and hunt the contrasting AI tells listed at the end. (Operator-ruled Conv 069; `DEC` at /r-end.)
+
+**Sentence-level:**
+- **Elliptical openings** — drops the implied subject/auxiliary when context carries it: "Happy to
+  discuss…", "Still pursuing the SaaS?" Selective, not constant. *(operator-pointed)*
+- **Self-softening of his own speech acts** — "I just wanted to…", "I've tried to…", "I like to…".
+  Downplays requests and even his own terms; low-imposition.
+- **Pairs over rhetorical triples** — pairs ("challenges and successes") rather than escalating
+  tricolons. A concrete list of three *real* items is fine and his.
+- **Emphatic full-forms when it matters** — sincerity gets "I am so glad" / "I do care", not the clipped
+  contraction. (Contractions stay the everyday default.)
+- **Marks judgements as his, hedges honestly** — "in my opinion", "to me", "my best guess"; measured,
+  non-overpromising ("there are too many unknowns").
+- **No business-jargon or gambling idioms** (Conv 069, from live editing) — never "the volume play",
+  "placed its bet", "bank it now", "land-grab", "a one-shot bet". Name the thing plainly.
+- **Avoid the word "cheap"** (Conv 069, operator) — "not a word I would use". Prefer "easy" (for low
+  friction/cost to do) or "shallow" / "little invested" (for low quality/investment), per the sense meant.
+
+**Stance toward the reader:**
+- **Partnership framing** — "you and I", "we"; the work as a shared undertaking.
+- **Leads with the human thing, then the business**; closes by opening a low-pressure door ("we can
+  discuss", "good luck!").
+- **Concrete, checkable specifics over generic praise** — looks before he speaks.
+- **Candor turned on himself** — names his own missteps plainly ("naively imposing coder logic", "a poor
+  excuse"). (Distinct from the Candor section above, which is about the *work*; this is about himself.)
+- **Competence as a specific, grounded skill, never a rank** — "I am very good at moving forward in the
+  face of unknowns." (Reinforces Humility above; this is the sanctioned form of a competence claim.)
+
+**Piece-level (long-form):**
+- **Opens with himself, concretely** — greeting + plain self-intro + an early turn + an evocative hook;
+  ecology surfaces early. Not a thesis or abstraction.
+- **Closes warm and encouraging** — the same gesture as his email sign-offs.
+- **Narrative-then-teaching arc**; narrates his own change of mind honestly, as structure.
+- **Coaches the reader directly** — "Imagine…", runs of plain imperatives; self-posed Q&A ("Why so much
+  effort? Because…").
+- **One-line paragraphs for emphasis** — but plain idioms / real emotional beats, never crafted aphorisms.
+- **Everyday analogies + gentle wit** — "brave new-ish world", "like car buying".
+- **Informal emphasis via caps / exclamation**, not rhetorical weight.
+- **H2s are varied** — a question, a label, an imperative; not forced into all-liftable-questions. (Note
+  for `GUIDE-REVIEW` step 5: reconcile with his natural variety rather than forcing every heading into a question.)
+
+**Native vocabulary for the judgement throughline** (use these, don't synthesise): "an inner sense", "my
+personal code and goals", "the questions that I must answer myself", "challenge what I am given".
+
+**On writing about nature / the ecology lens** (Conv 069, from live editing): frame animals and life as an
+**ecologist reads them — the underlying principle / selection pressure** — never anthropomorphically (no
+animal intent or feeling: "hoping", "decides", "stopped paying attention", "suffers"). **Agency and choice
+belong to humans.** When an animal is used as a totem/archetype applied to the reader, make the borrowing
+explicit; the substance lives in the named principles, not in the animal's "choices".
+
+### CC structural AI-tells to hunt in Fraser's copy (Conv 069 — extends the signature-phrase audit)
+Fraser uses none of these; always surface each in a draft meant to be his:
+- Escalating **rule-of-three / tricolon** of abstractions (he pairs).
+- **"It's not X, it's Y" antithesis** / the correction-pivot.
+- **Signposting** — "Here's the thing", "The key insight", "At its core", "The reality is".
+- **Boosting adverbs** — "crucially", "fundamentally", "ultimately".
+- **Crafted aphoristic section-closers** (his short lines are plain, not zingers).
+- Over-even rhythm balanced *for effect* rather than for clarity.
+
 ## On a "site config file"
 The site repo (`fgw-26`) has no brand/voice config today; this file is the durable standard. If a
 machine-enforceable voice/brand config in the site repo is wanted, that's a design question for the
