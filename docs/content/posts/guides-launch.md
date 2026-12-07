@@ -10,17 +10,17 @@ created: Conv 058
 published: 2026-11-23     # Conv 058 — LinkedIn (frasergorrie.com/guides/ card = pillar triangle)
 post_url: https://www.linkedin.com/feed/update/urn:li:activity:7530711461728301056/   # recorded Conv 061
 stats:                       # latest-snapshot numbers (source of truth for /r-post-stats); history in ## Outcomes
-  last_read: 2026-11-27      # Conv 061 (refreshed)
-  day: 4
-  status: active
+  last_read: 2026-12-06      # Conv 068 (final read, 1 day before the ~2wk horizon)
+  day: 13
+  status: settled
   due: 2026-12-07
-  impressions: 72
-  reached: 41
-  reactions: 1
+  impressions: 97
+  reached: 54
+  reactions: 2
   comments: 0
   reshares: 0
   clicks: n/s
-  read: slow steady growth; engagement still flat
+  read: plateaued — modest reach, engagement flat (2 reactions, 0 comments/reshares)
 ---
 
 # Launch lead — cross-pillar (LinkedIn)
@@ -65,8 +65,19 @@ early-phase readership proxy._
 **Tracking (LinkedIn horizon ~2 weeks, operator-ruled Conv 059):**
 - ✅ early read — Conv 059 (2026-11-24, ~day 1), below.
 - ✅ trajectory read — Conv 061 (2026-11-26, ~day 3), below.
-- ⬜ **LinkedIn FINAL read due ~2026-12-07** (pub 11-23 + 14d) — do at the nearest GSC sweep on/after that
-  date, then mark this post `settled`. Inbound referencing the post is logged anytime, no horizon.
+- ✅ **FINAL read — Conv 068 (2026-12-06, ~day 13), below.** Post marked `settled` (captured 1 day before the
+  nominal Dec-7 horizon; plateaued, so the extra day is immaterial). Inbound referencing the post is logged
+  anytime, no horizon.
+
+**Conv 068 FINAL read (2026-12-06, ~13 days post-publish — settled):**
+- Impressions: **97** (was 72 at Conv 061; +25) · Members reached: **54** (was 41; +13) · 72% in-network / 28% out
+- Reactions: **2** (was 1; +1) · Comments: **0** · Reshares: **0**
+- Profile viewers from post: **2** · Followers gained: **0**
+- Link clicks (→ `/guides/`): still **not surfaced** by LinkedIn post analytics; GA4 referral check not run
+- Qualitative (inbound referencing this post, verbatim): none
+- Read: modest but real reach growth over the 2-week window (72→97 impressions, 41→54 reached); engagement
+  stayed flat (1→2 reactions, no comments/reshares). A quiet, teaching-first launch lead — reached ~54 people,
+  mostly in-network, with little active engagement. Settled.
 
 **Conv 061 trajectory read (2026-11-26, ~3 days post-publish):**
 - Likes / reactions: **1** (unchanged)

@@ -33,6 +33,20 @@ is **live**, not what is finished.
 > prod + staging**. The two Ordered rows below still stand.
 
 ### [GOOGLE-SERVICES] · added Conv 035 · standing GSC monitor (initial alignment ✅ Conv 035)
+
+⬜ **NEXT-SWEEP MINI-TASKS (carry-forward — rewrite this block at the end of every run; `DEC` at /r-end, Conv 068).** Each run: do these first, then replace the list with the new run's next-steps. Seeded Conv 068:
+- [ ] GSC — verify the **8 Conv-068 request-index pushes** got crawled+indexed (~1-day lever): `/history/` + the 7 case pages (`/work/` `discover-jesus`, `discover-the-ub`, `learning-marketplace`, `personal-productivity-app`, `redline`, `this-site`, `translation-platform`). The 5 `/record` pages were deliberately NOT pushed (zero traffic/impact, Conv 068). Any still Last-crawled N/A = push failed → re-try.
+- [ ] GSC — confirm the `/api/contact` 4xx validation flipped to Passed/dropped (fix live Conv 061, validation "Started").
+- [ ] GSC — **standing practice: each sweep, spend the ~10/day request-indexing quota on still-unindexed submitted pages** (operator, Conv 068). Push the remaining discovered-never-crawled work pages; at a deploy, prioritise the new URLs (next deploy = the r/K article + Planning guide).
+- [ ] GA4 — **PROBATION DECISION (operator, Conv 068):** verify the Conv-068 internal-traffic fix bit in live data — dark-page views (`/writing/`, `/library/`) stopped climbing + guide views/user ratios normalised. If clean → keep a slimmed, bot-resistant GA4 section (engaged sessions / engagement rate / key events, geo-filtered). If still noise → **demote GA4 to a single line**; lead on GSC + inbound contacts + social outcomes.
+- [ ] GA4 (optional) — consider adding a **contact-form-submission key event** so real inbound is captured (currently 0 key events); or just track inbound via the emails the form generates.
+- [ ] GA4 — re-verify the `/24` (`99.236.63.0/24`) still contains `home-IPv4` (dynamic IP; update the rule + republish if it left the subnet).
+- [ ] LinkedIn/X — per-pillar follow-on posts (Trust→Steering→Deciding) + next X-native post are the open cadence (not a sweep task; noted for awareness).
+
+🆕 **STANDING REPORT SHAPE (operator, Conv 068; `DEC` at /r-end).** Every run emits a **summary-of-changes** report with four sections — **GSC · GA4 · LinkedIn · X** — each = *what changed since last run* + *potential next steps* (next-steps become the carry-forward mini-tasks above). The **GA4 section additionally carries, every run:** (a) **site-impact summary**; (b) **traffic by country**; (c) **the `/work` → `/work/{slug}` → `/work/{slug}/record` click-through funnel** (are the case-study + `/record` pages getting any onward traffic — do the `/record` pages have impact?). Method detail: `_cc/content-analytics.md`.
+
+⚖️ **GA4 bot-skepticism re-weight (operator, Conv 068; `DEC` at /r-end).** Raw GA4 Users/Views are bot-polluted at this traffic scale. So: **lead the impact story with GSC (bot-free) + actual inbound contacts**; in GA4 report only the **bot-resistant metrics — engaged sessions, engagement rate, key events — geo-filtered to target markets**, and relegate raw Users/Views to a one-line caveat. 🔴 **GA4 is on ONE-SWEEP PROBATION:** next sweep, judge whether the Conv-068 internal-traffic fix actually cleaned the data (dark-page `/writing/`+`/library/` views stopped; guide views/user ratios normalised). If still noise → **demote GA4 to a single line** and rely on GSC + inbound + social outcomes. (GA4 already auto-excludes *known* crawlers; what leaks through is JS-executing bots.)
+
 ✅ **Initial alignment done Conv 035** (via Chrome, operator's GSC session): submitted the correct
 `sitemap-index.xml` (Success, 22 URLs); removed the broken legacy `sitemap.xml`; requested homepage
 re-crawl; confirmed verified ownership / valid robots / HTTPS / **no manual actions** / AI "Include";

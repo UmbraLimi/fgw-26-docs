@@ -142,8 +142,8 @@ the Conv-063 hopper item. (Investigation ran Conv 063 — findings below.)
 
 | Piece | Type | Published | Likes | Clicks | Qualitative / read |
 |-------|------|-----------|-------|--------|--------------------|
-| `guides-launch` | post · LinkedIn | 2026-11-23 | 1 | n/s¹ | Conv 061 (3d in): **66 impr / 38 reached** (74% in-network), 0 comments·reposts·saves — slow steady growth (was 50/31 at day 1), engagement flat · ⬜ **final read due ~2026-12-07** |
-| `x-judgement-throughline` | post · X | 2026-11-26 | 0 | n/a² | Conv 061 (day 0, early): **26 views**, 0 likes·reposts·bookmarks, 1 reply (no content renders) — too early · ⬜ **final read due ~2026-11-28** |
+| `guides-launch` | post · LinkedIn | 2026-11-23 | 2 | n/s¹ | ✅ **settled** — Conv 068 final (day 13): **97 impr / 54 reached** (72% in-network), 2 reactions, 0 comments·reposts·saves. Modest reach growth (72→97, 41→54), engagement flat. |
+| `x-judgement-throughline` | post · X | 2026-11-26 | 0 | n/a² | ✅ **settled** — Conv 068 final (day 10, overdue): **40 views**, 0 likes·reposts·bookmarks, 1 reply. Flatlined, zero engagement. |
 
 ¹ **n/s = not surfaced** — LinkedIn's post analytics shows no link-clicks metric for this post. Clicks to `/guides/` would have to come from GA4 referral traffic (not yet pulled).
 

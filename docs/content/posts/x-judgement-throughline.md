@@ -10,17 +10,17 @@ created: Conv 060
 published: 2026-11-26      # Conv 060 — X (@frasergorrie)
 post_url: https://x.com/frasergorrie/status/2125971418726740081
 stats:                       # latest-snapshot numbers (source of truth for /r-post-stats); history in ## Outcomes
-  last_read: 2026-11-27      # Conv 061 (refreshed)
-  day: 1
-  status: active
+  last_read: 2026-12-06      # Conv 068 (final read; was overdue from 2026-11-28)
+  day: 10
+  status: settled
   due: 2026-11-28
-  views: 37
+  views: 40
   likes: 0
   reposts: 0
   bookmarks: 0
   replies: 1
   clicks: n/a
-  read: quiet; views climbing, no engagement yet
+  read: flatlined — 40 views, zero engagement (0 likes/reposts/bookmarks, 1 reply)
 ---
 
 # Judgement throughline (X) — first X-native post
@@ -46,9 +46,15 @@ early-phase readership proxy._
 
 **Tracking (X horizon ~48h, operator-ruled Conv 059):**
 - ✅ early read — Conv 061 (2026-11-26, ~day 0 / hours post-publish), below.
-- ⬜ **X FINAL read due ~2026-11-28** (pub 2026-11-26 + 2 days) — do at the nearest GSC/analytics sweep
-  on/after that date, then mark this post `settled`. Inbound referencing the post is logged anytime, no
-  horizon.
+- ✅ **FINAL read — Conv 068 (2026-12-06, ~day 10; overdue from the ~Nov-28 horizon), below.** Post marked
+  `settled`. Inbound referencing the post is logged anytime, no horizon.
+
+**Conv 068 FINAL read (2026-12-06, ~10 days post-publish — settled, overdue):**
+- Views (impression proxy): **40** (was 37 at Conv 061 / 26 at day 0; +3 since last read — essentially flat)
+- Likes: **0** · Reposts: **0** · Bookmarks: **0** · Replies: **1** (unchanged; no reply content renders)
+- Qualitative (inbound referencing the post, verbatim): none
+- Read: the first X-native post flatlined — 40 lifetime views, zero engagement over 10 days. Consistent with a
+  near-zero-follower account seeding a new channel; a measurement baseline, not a signal. Settled.
 
 **Conv 061 early read (2026-11-26, ~hours post-publish — NOT final; numbers not yet settled):**
 - Views (impression proxy): **26**
