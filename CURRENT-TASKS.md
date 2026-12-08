@@ -311,7 +311,7 @@ library launch (gated on the first article — see `[CONTENT-LIBRARY]`).
 - [ ] Review-15 Cross-linking (FAQ + the 3 pillar guides)
 - [ ] Review-16 Masking check (anecdotes not client-identifiable)
 - [ ] Review-17 Final whole-page review + declare final + graduate (→ dossier, 8-section)
-**Published:** — (dark; ships with the combined library launch).
+**Published:** — (dark; ships with the combined library launch). 🔴 **At publish: set `pubDate` to the real publish date** (frontmatter currently placeholder `2026-12-06`). (Conv 071, from hopper.)
 
 ### [HOME-LATEST] · promoted Conv 066 · home-page "latest content" section (skill-curated)
 A section on the LIVE home page showing **2** content pieces in the new **small-card format**
@@ -711,6 +711,16 @@ Source: `_cc/voice-samples.md` Sample 7. (Promoted from the Conv-069 hopper.)
 
 ## ✅ Completed (tags — full records in commits / `DECISIONS.md` / `docs/convs/`)
 
+- **Conv 071:** **Article colophon lightbox scaffolded (dark) + `[WRITING-herring-or-whale]` header rework.**
+  New `ArticleColophon.astro` (square teaser tiles → native-`<dialog>` modal: full plate in natural aspect +
+  provenance moved into the modal), blog schema gained `subtitle` / `relatedGuides` / `colophon`, wired into
+  `writing/[slug].astro`; first `images` entry `lepus-cuniculus-schreber` (real rabbit square + PROVISIONAL full
+  plate pending the operator's cut-out). **Article front-matter:** subtitle as an eyebrow deck ("An unusual angle
+  on building software with AI"); cross-cutting **Related guides** mini-cards (date-only header, no single pillar;
+  silver `--bar-article` lede identity-bar mirroring the guide pillar stripe); TL;DR moved top→closing "In Summary"
+  before the CTA. Rabbit source = **Schreber CCXXXVI.A** engraving (over the Iconographia litho, Buffon scene, Bewick
+  hare). New `_cc/colophon-image-candidates.md` finds-log + a COLOPHON rule to log every PD image found. Typecheck
+  clean, browser-verified both ends. `DEC-071-1..5`.
 - **Conv 066:** **`[LIBRARY-CARDS]` + `[HOME-LATEST]` built (dark).** **Card redesign:** a small-card `Card`
   variant (10rem floor), rotated left-edge **type-labels** (GUIDE/ARTICLE/LINKEDIN/X) in the 24px rail + per-
   type **bars** (pillar / silver / white+keyline), **image-optional** thumbnails (square treatment, guides

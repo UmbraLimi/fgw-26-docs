@@ -2,9 +2,33 @@
 
 🔴 **Generated — do not edit.** A deterministic projection of `DECISIONS.md`: each entry's heading + its `Decision:` gist (tombstones = heading only). Regenerate with `.claude/scripts/gen-decisions-digest.sh`; `/r-end` refreshes it when `DECISIONS.md` changed. Load THIS file to scan for precedent, then open the cited `DEC-NNN-N` in `DECISIONS.md` for the full Decision/Rationale/Consequences.
 
-_As of 2026-12-07._
+_As of 2026-12-08._
 
 ---
+
+### DEC-071-6 — Article TL;DR relocated to a closing "In Summary" section
+
+The herring article's top "In short" TL;DR blockquote moves to a closing `## In Summary` section, placed just before the whale-close/CTA so the CTA is the final beat. Reverses the Conv-069 top-of-page TL;DR placement.
+
+### DEC-071-5 — Article subtitle deck, eyebrow-styled
+
+Blog articles gain an optional `subtitle` deck under the title, rendered as an eyebrow kicker (small-caps, letter-spaced, accent). The herring article's subtitle = "An unusual angle on building software with AI".
+
+### DEC-071-4 — Cross-cutting article header: date-only + "Related guides" mini-cards + type-coloured lede bar
+
+An article drawing on multiple pillars declares `relatedGuides: Pillar[]` and shows **no single-pillar header** (date only); the pillars it touches appear in a foot **"Related guides"** block of mini-cards (pillar-colour bar + label + guide title, whole card clickable, blurb dropped). The lede gains the guide-style left identity bar, coloured by the piece's **type** — silver `--bar-article` for articles, pillar colour for guides, white for posts — matching the Library card edge-bar system.
+
+### DEC-071-3 — Article colophon = teaser → modal lightbox (reusable article pattern)
+
+Blog articles present their colophon as an ordered row of **square teaser tiles** that open the full plate (natural aspect ratio) + its provenance in a native-`<dialog>` **modal lightbox** — distinct from the guides' static foot-colophon. Driven by a `colophon: reference(images)[]` list.
+
+### DEC-071-2 — Rabbit engraving = Schreber *Die Säugthiere* plate CCXXXVI.A
+
+The rabbit in the herring article's animal set = *Lepus cuniculus* from Schreber's *Die Säugthiere in Abbildungen nach der Natur* plate CCXXXVI.A (hand-coloured copperplate engraving, public domain).
+
+### DEC-071-1 — Log every public-domain image we find (used or not)
+
+Every PD image found while sourcing colophon art is logged in `_cc/colophon-image-candidates.md` with at least its source URL + one species name, whether or not it ships; a `COLOPHON.md` workflow note points to it.
 
 ### DEC-069-3 — Content-draft workflow: shape in `.scratch`, prose-edit in-repo + viewable in dev
 

@@ -8,6 +8,38 @@ open the cited entry here. Full format: `reference/CONV-FORMAT.md`.
 
 ---
 
+## Conv 071
+
+### DEC-071-6 — Article TL;DR relocated to a closing "In Summary" section
+**Decision:** The herring article's top "In short" TL;DR blockquote moves to a closing `## In Summary` section, placed just before the whale-close/CTA so the CTA is the final beat. Reverses the Conv-069 top-of-page TL;DR placement.
+**Rationale:** the top TL;DR largely restated the lede (`longDescription`), stacking three framing layers (subtitle + lede + TL;DR) before the body; the summary reads well as an end recap. The Conv-069 reasons for top placement — (a) GEO answer-first, (b) name AI in line 1 — are mostly preserved: AI is still named immediately by the subtitle + lede; only "best answer first" is traded for a cleaner top (a mild, conscious GEO cost). Alternative that lost: keep the TL;DR at the top (Conv 069); drop it entirely.
+**Consequences:** top is now title → subtitle → lede → body, with "In Summary" recapping before the CTA. Tuning Google's result snippet stays a `GUIDE-REVIEW` step-14 job on the `snippet` field (which — not the lede — drives the meta description + JSON-LD).
+
+### DEC-071-5 — Article subtitle deck, eyebrow-styled
+**Decision:** Blog articles gain an optional `subtitle` deck under the title, rendered as an eyebrow kicker (small-caps, letter-spaced, accent). The herring article's subtitle = "An unusual angle on building software with AI".
+**Rationale:** a title kicker frames the piece's *angle*, distinct from the lede's *summary*; the eyebrow treatment isolates it from the same-size lede it competed with when styled as body text. Wording de-hyped from the operator's draft "A novel way to build software with AI" — "novel" over-claims (VOICE: no hype/rank) and "a way to build software" mis-promises a method, where the piece is a decision lens. Alternatives that lost: the "A novel way…" wording; `text-lede` styling (competed with the lede).
+**Consequences:** new optional `subtitle` blog field; rendered in `writing/[slug].astro`. Not a third/fourth "description" — `shortDescription`/`longDescription`/`snippet` serve cards + SEO; the subtitle is a title element.
+
+### DEC-071-4 — Cross-cutting article header: date-only + "Related guides" mini-cards + type-coloured lede bar
+**Decision:** An article drawing on multiple pillars declares `relatedGuides: Pillar[]` and shows **no single-pillar header** (date only); the pillars it touches appear in a foot **"Related guides"** block of mini-cards (pillar-colour bar + label + guide title, whole card clickable, blurb dropped). The lede gains the guide-style left identity bar, coloured by the piece's **type** — silver `--bar-article` for articles, pillar colour for guides, white for posts — matching the Library card edge-bar system.
+**Rationale:** forcing a genuinely cross-pillar piece into one pillar tag + one up-link under-sells it (the herring article spans planning/steering/trust with a deciding CTA). Chose option B (fully cross-cutting) over A (keep a single "home" pillar + a related block). The lede bar mirrors the guide stripe for consistency; type-colour (not pillar) because a cross-cutting article has no pillar and type-colour already identifies it on cards. Alternatives that lost: A (single primary pillar header + related); a 2×2 / multi-pillar header; keeping the per-guide blurb (it duplicated the TRUSTING guide's title).
+**Consequences:** new `relatedGuides` blog field + resolver + mini-card block in `writing/[slug].astro` (fallback = the legacy single-pillar up-link); the blog lede gets the `--bar-article` stripe. A `planning` row auto-appears when that pillar/guide ships.
+
+### DEC-071-3 — Article colophon = teaser → modal lightbox (reusable article pattern)
+**Decision:** Blog articles present their colophon as an ordered row of **square teaser tiles** that open the full plate (natural aspect ratio) + its provenance in a native-`<dialog>` **modal lightbox** — distinct from the guides' static foot-colophon. Driven by a `colophon: reference(images)[]` list.
+**Rationale:** four full plates stacked at the foot overweight the end; a small clickable teaser → modal reveal keeps the colophon's "tease, then reveal" spirit, moves the provenance into the modal, and scales to N animals. Alternatives that lost: four full plates at the foot; a single composited r→K row figure; (teaser → full-plate reveal chosen over shrunk-full-plate → enlarge).
+**Consequences:** new `ArticleColophon.astro` + `colophon` blog field + resolver in `writing/[slug].astro`; images entries carry `square` + `colophon` treatments (as guides do). The herring article is scaffolded with the rabbit entry (provisional full plate pending the operator's cut-out). The earlier composite-row / size-weighting work is retired.
+
+### DEC-071-2 — Rabbit engraving = Schreber *Die Säugthiere* plate CCXXXVI.A
+**Decision:** The rabbit in the herring article's animal set = *Lepus cuniculus* from Schreber's *Die Säugthiere in Abbildungen nach der Natur* plate CCXXXVI.A (hand-coloured copperplate engraving, public domain).
+**Rationale:** a correct-species rabbit that matches the hand-coloured-engraving aesthetic of the Bloch herring and the Chelonia turtle. Alternatives that lost: the Iconographia white-background rabbit (correct + already isolated, but a tonal lithograph that reads too photographic beside the engravings); the Buffon "Le Riche" plate (a full landscape scene, won't isolate cleanly); the Bewick 1791 figure (clean engraving, but a hare, not a rabbit).
+**Consequences:** source + square + provisional colophon committed as the `lepus-cuniculus-schreber` images entry; the URL + rejected candidates are recorded in the finds-log.
+
+### DEC-071-1 — Log every public-domain image we find (used or not)
+**Decision:** Every PD image found while sourcing colophon art is logged in `_cc/colophon-image-candidates.md` with at least its source URL + one species name, whether or not it ships; a `COLOPHON.md` workflow note points to it.
+**Rationale:** sourcing research is costly, and a plate rejected for one piece is often the right single colophon for a later one; a multi-animal plate needs only one of its species named to stay findable. Alternative that lost: record only the chosen image's provenance (loses the rejected-but-viable finds).
+**Consequences:** new durable finds-log seeded with the r/K article's four sources + all rabbit candidates + others seen; `COLOPHON.md` carries the rule.
+
 ## Conv 069
 
 ### DEC-069-3 — Content-draft workflow: shape in `.scratch`, prose-edit in-repo + viewable in dev

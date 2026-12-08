@@ -1,25 +1,12 @@
-**Conv:** 070 ended (null conv — no work done) · **Machine:** MacMiniM4Pro · **Branch:** docs: `main`, code: `main`
+**Conv:** 071 ended · **Machine:** MacMiniM4Pro · **Branch:** docs: `main`, code: `main`
 
 ## Where we left off
 
-Conv 070 was opened and immediately closed with no work done — nothing advanced. The substantive
-handoff is still Conv 069's: the conv was about **voice**. CC's r/K first draft read as AI-authored, so
-the operator supplied a corpus of his own **pre-AI prose** (8 pieces); CC distilled his signatures into
-`VOICE.md` ("Fraser's writing signatures") and **rebuilt the article against them** — new opening (bio +
-a **totem/archetype** framing), a **totem → named-axes → overlay** spine with a nature→business→AI
-translation table, a top **TL;DR**, **offspring broadened** to "what you build with AI" (apps/content/
-sites; Fraser's case + CTA stay software), **r-end re-weighted** from volume → under-investment. Two
-standing changes: a learn-from-edits rule that grows `VOICE.md` from the operator's rewords
-(`DEC-069-2`), and content now drafts **in-repo + viewable in dev** (`DEC-069-3`).
+Conv 071 was the herring article's **image + header** pass (operator-led; the operator edits the prose, CC owns structure/build/image treatment). The article's colophon is now a **teaser → modal lightbox** (`DEC-071-3`): a row of square teaser tiles opens the full plate (natural aspect) + provenance in a native-`<dialog>` modal. It's **scaffolded** — only the rabbit `images` entry (`lepus-cuniculus-schreber`) exists, with a CC-made **provisional** full plate. Header reworked: subtitle eyebrow-deck, cross-cutting **Related guides** mini-cards (date-only header, no pillar), a silver `--bar-article` lede identity bar, and the top TL;DR moved to a closing "In Summary" before the CTA. Rabbit source settled on the **Schreber CCXXXVI.A** engraving. All dark behind `WRITING_LIVE`/`LIBRARY_LIVE`; one combined launch, co-gated with the Planning guide. Dev server may still be running at localhost:4321 (`astro dev stop`).
 
 ## Next action
 
-**Continue the top-down prose redline of the herring draft.** TL;DR + the opening ("Biology meets
-business" / "Animals as archetypes") are settled; the body from `## The principles underneath` down is
-drafted but not yet redlined. Edit the in-repo file `fgw-26/src/content/blog/herring-or-whale.md`
-(`draft:true`, dark behind `WRITING_LIVE`), viewable in dev at `/writing/herring-or-whale/`;
-redline/process notes + the AI-free voice corpus live at `.scratch/herring-or-whale.redlines.md` and
-`_cc/voice-samples.md`. This remains the launch-gating first article (co-gated with the Planning guide).
+**Finish the colophon gallery when the operator's hand-lassoed cut-outs arrive** — 3 more square tiles (herring · turtle · whale) + 4 clean full-figure plates. For each: duotone (house recipe) + set facing, create its `images` entry (`square` + `colophon` treatments + `provenance.json`), swap the provisional rabbit full plate, then extend the article `colophon:` list to the four in r→K order. Blocked until the cut-outs land. (1 carried hopper item: the **card-thumbnail** animal — decide once the 4 squares exist; not a 2×2 grid.)
 
 ## 🔬 Carried findings
 
