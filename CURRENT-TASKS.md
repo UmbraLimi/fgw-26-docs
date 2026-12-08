@@ -266,6 +266,7 @@ library launch (gated on the first article — see `[CONTENT-LIBRARY]`).
 
 ### [WRITING-herring-or-whale] · added Conv 067 · (working) "Are you a herring or a whale?" — r/K "offspring" flagship article
 🎯 **The first blog article — co-gates the combined library launch with the Planning guide** (see `[WRITING-BUILDOUT]` / `[CONTENT-LIBRARY]`). Article track; dark behind `WRITING_LIVE`. Scaffolded Conv 067 via `/r-content` (graduated from the Unshaped r/K backlog idea).
+🔄 **Conv 069 — voice + structure pass (prose-edit phase; draft moved in-repo).** Rebuilt in Fraser's voice (new `VOICE.md` "writing signatures" distilled from his AI-free prose). Reframes this conv: (a) opening is now **"Biology meets business"** bio + a **totem/archetype** framing (animals as totems applied to the reader; substance lives in named axes) — satisfies the no-anthropomorphism rule; (b) spine = **totem → named axes (survival strategy · effort · climate) → overlay** with a nature→business→building-with-AI **translation table**; (c) a top **TL;DR**; (d) **offspring broadened** to "what you build & ship with AI" (apps/content/sites) — Fraser's case + CTA stay software; (e) **r-end re-weighted** from volume → *under-investment / shallowness* (content-farm = many thin; one shallow app = few-but-shallow); (f) r/K framed as ecologists' *characterisation*, not "answers life chose"; "cheap" scrubbed. 📍 **Draft now lives at `fgw-26/src/content/blog/herring-or-whale.md`** (dev: `/writing/herring-or-whale/`); redline/process notes `.scratch/herring-or-whale.redlines.md`; AI-free voice corpus `_cc/voice-samples.md`. Prose redline in progress — TL;DR + opening settled. Workflow (DEC Conv 069): shaping in `.scratch`, prose edits in-repo + viewable in dev.
 **Take:** Ecology's r/K selection is a lens for *what kind of thing* you build + sell with AI — a spectrum, not a binary. r end = many cheap offspring, most die (herring); K end = few, heavily tended (whale); between = mixed + normal (rabbit, turtle). AI collapsed the cost of *producing* offspring, so the r end is newly, seductively cheap — but cheap to make ≠ good ≠ fit. **Hinge: the differentiator is human EFFORT** (planning + steering + domain judgement/trust), the thing AI won't supply. Primary question **"what are your offspring?"**, close second **"how variable is your climate?"**. Fraser = one worked whale (custom software, few long-term clients, tended).
 **Emphasis (spine):** "What are your offspring?" first; climate variability just beneath; human effort throughout.
 **Outline (kept arc):** `.scratch/rk-article-shaping.md` (v3+, Conv 067) — 12 sections, 2 tables (§2 map, §5 four-strategy matrix), 2 diagrams (§7 2×2, §8 r→K row), §9 succession chart TBD. Graduates into the dossier at sign-off.
@@ -287,9 +288,9 @@ library launch (gated on the first article — see `[CONTENT-LIBRARY]`).
 - [x] Create-1 Slot (article → Steering primary; + Trust + Planning)
 - [x] Create-2 Take (Conv 067)
 - [x] Create-3 Outline + named emphasis (Conv 067, kept in `.scratch`)
-- [ ] Create-4 First draft from the outline ← **NEXT**
-- [ ] Create-5 Coordinate view (`.scratch/herring-or-whale-view.txt`)
-- [ ] Create-6 Point-form skeleton → operator augment → second draft
+- [x] Create-4 First draft (Conv 067) + full Conv-069 voice/structure rebuild
+- [~] Create-5 Coordinate view — folded into the live in-repo/dev redline (Conv 069)
+- [~] Create-6 Operator-augmented revision underway (Conv 069, prose-edit phase) ← **NEXT**
 - [ ] Image (`COLOPHON`) crop 4 engravings + shared duotone, build r→K row figure, provenance.json, wire `image`
 - [ ] Review-1 Coordinate-view redline (whole-draft-first)
 - [ ] Review-2 "It" pass
@@ -693,7 +694,16 @@ candidate rows in §9, dispositions in §10. Next re-weigh: the **Conv 75** watc
 
 ## ⏸️ Parked
 
-_None._
+### [HOW-I-WORK-PAGE] · promoted Conv 069 · put Fraser's "how I work" statement on the site
+💡 **Idea (operator, Conv 069).** Fraser's reusable, client-augmented working-method statement (time
+blocks · mini-goals · weekly cadence · experimental priority-flexibility · transparent billing) — his
+voice Sample 7 — is worth a place on the site, likely referenced from `/work`. Design questions to settle
+when picked up:
+- **Form:** reduced vs full. 🔴 Omit specific rates — publishing them anchors pricing + kills negotiating room.
+- **Re-voice:** written 1:1 ("you and I"); recast for an unseen public reader (no partner on the other end).
+- **Placement:** new page? a Method/Phases addendum? a `/work` link? Overlaps existing Method/Phases — avoid duplication.
+- **Effect:** good GEO (a clean, answerable "engagement model"); keep it in the site voice.
+Source: `_cc/voice-samples.md` Sample 7. (Promoted from the Conv-069 hopper.)
 
 ---
 

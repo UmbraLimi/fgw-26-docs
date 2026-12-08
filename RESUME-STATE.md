@@ -1,23 +1,24 @@
-**Conv:** 068 ended · **Machine:** MacMiniM4Pro · **Branch:** docs: `main`, code: `main`
+**Conv:** 069 ended · **Machine:** MacMiniM4Pro · **Branch:** docs: `main`, code: `main`
 
 ## Where we left off
 
-Conv 068 ran the **`[GOOGLE-SERVICES]` cadence sweep** (GSC + GA4). GSC is healthy and indexing is progressing
-on its own (9/22 submitted indexed, all 4 guides confirmed, `/history/` + 7 case pages request-indexed; the 5
-`/record` pages skipped as zero-impact). The headline was GA4: the Conv-063 operator-traffic exclusion had
-**never actually been live** (the internal-traffic rule sat unpublished + the IP had drifted + no IPv6) — fixed
-by publishing **Tag Manager Version 2** with IPv4 `99.236.63.0/24`, IPv6 dropped (`DEC-068-1`). The sweep is now
-a standing **4-section summary-of-changes report** (GSC/GA4/LinkedIn/X) with carry-forward **mini-tasks in the
-task row** (`DEC-068-2/3`), and **GA4 is on one-sweep probation** (`DEC-068-4`). Both live social posts settled
-(flat). Next sweep ~Conv 77.
+Conv 069 was about **voice**. CC's r/K first draft read as AI-authored, so the operator supplied a
+corpus of his own **pre-AI prose** (8 pieces); CC distilled his signatures into `VOICE.md` ("Fraser's
+writing signatures") and **rebuilt the article against them** — new opening (bio + a **totem/archetype**
+framing), a **totem → named-axes → overlay** spine with a nature→business→AI translation table, a top
+**TL;DR**, **offspring broadened** to "what you build with AI" (apps/content/sites; Fraser's case + CTA
+stay software), **r-end re-weighted** from volume → under-investment. Two standing changes: a
+learn-from-edits rule that grows `VOICE.md` from the operator's rewords (`DEC-069-2`), and content now
+drafts **in-repo + viewable in dev** (`DEC-069-3`).
 
 ## Next action
 
-Resume the **r/K first article** (`[WRITING-herring-or-whale]`): coordinate view → point-form skeleton →
-operator augment → second draft (`GUIDE-CREATE` steps 5–6), then the image step + `GUIDE-REVIEW` finalize. It
-co-gates the combined library launch with the **Planning guide** (`DEC-067-2`), so the article + `[GUIDE-PLANNING]`
-are the work standing between here and launch. (`[GOOGLE-SERVICES]` is not due again until ~Conv 77; its
-mini-tasks live on the board row for that sweep.)
+**Continue the top-down prose redline of the herring draft.** TL;DR + the opening ("Biology meets
+business" / "Animals as archetypes") are settled; the body from `## The principles underneath` down is
+drafted but not yet redlined. Edit the in-repo file `fgw-26/src/content/blog/herring-or-whale.md`
+(`draft:true`, dark behind `WRITING_LIVE`), viewable in dev at `/writing/herring-or-whale/`;
+redline/process notes + the AI-free voice corpus live at `.scratch/herring-or-whale.redlines.md` and
+`_cc/voice-samples.md`. This remains the launch-gating first article (co-gated with the Planning guide).
 
 ## 🔬 Carried findings
 

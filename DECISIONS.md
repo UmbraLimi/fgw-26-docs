@@ -8,6 +8,23 @@ open the cited entry here. Full format: `reference/CONV-FORMAT.md`.
 
 ---
 
+## Conv 069
+
+### DEC-069-3 — Content-draft workflow: shape in `.scratch`, prose-edit in-repo + viewable in dev
+**Decision:** A content piece is **shaped** in `.scratch` (free, uncommitted — outline/structure), but once **prose editing** begins the working document is the real file in the code repo (`fgw-26`), edited directly and **viewable in dev**. Parallel working copies in `fgw-26-docs/docs/content` are retired.
+**Rationale:** the operator wants to read prose in situ (rendered, in dev) while line-editing, not in a detached docs-repo copy; shaping stays cheap in scratch. Alternative that lost: keep the working draft in the docs repo — a detached, non-rendered second source of truth.
+**Consequences:** the herring draft moved to `fgw-26/src/content/blog/herring-or-whale.md` (`draft:true`, dark behind `WRITING_LIVE`; dev `/writing/herring-or-whale/`); redline/process notes live at `.scratch/herring-or-whale.redlines.md`; the docs-repo `-or.md` copy was deleted (content preserved in the repo file).
+
+### DEC-069-2 — Standing directive: hone Fraser's voice from his edits to CC prose
+**Decision:** On every operator reword of CC-authored prose, CC classifies the change **voice** ("I wouldn't say it that way") vs **context** (this piece's subject/argument) — the operator may annotate the reason, CC asks when unclear — and surfaces **only voice-class** changes as one-line `VOICE.md` candidates for operator ruling; confirmed ones accrete to the signatures / AI-tell lists. Further AI-free sample-gathering is opportunistic only. (CLAUDE.md References rule, active immediately.)
+**Rationale:** the residual voice gap surfaces only in live drafting, which static samples don't capture; the operator's correction of real CC prose is the worked-contrast lesson made continuous, near-zero added cost. The voice/context split (with operator reason-annotation) guards against over-fitting a one-off into a rule. Alternative that lost: gather more AI-free sample articles (diminishing returns at ~80% signature coverage; good long-form scarce). Extends the Conv-040 turn-of-phrase accretion to CC's own corrected prose.
+**Consequences:** `VOICE.md` grows from live editing. First lap this conv landed "no business/gambling idioms", "avoid 'cheap'", and the ecology-lens / no-anthropomorphism signature from operator rewords.
+
+### DEC-069-1 — Teach CC Fraser's voice from his AI-free prose; distil signatures + store the corpus
+**Decision:** Teach CC Fraser's authentic voice by reading a corpus of his **pre-AI prose** (8 pieces — 7 emails across business/personal/delicate/first-contact registers + 1 long-form public article), distilling the recurring patterns into a new `VOICE.md` "Fraser's writing signatures" section (+ a list of CC structural AI-tells to hunt + his native judgement lexis), and storing the corpus durably in git at `_cc/voice-samples.md` (working analysis `_cc/voice-extraction.md`). **Redaction policy:** third-party personal names → role placeholders, emails/logins redacted, credentials removed; company/product names kept (operator's call, own repo).
+**Rationale:** CC's first draft read as AI-authored; the operator's real prose is the ground truth for his voice — it gives the sentence-level DNA, lexis, and piece architecture no curated core captures. Alternatives that lost: rely on the existing `VOICE.md` core + ad-hoc correction (never captured his actual patterns); store the corpus in `.scratch` only (non-durable, lost on fresh checkout).
+**Consequences:** `VOICE.md` carries concrete signatures (elliptical openings, self-softening, pairs-over-tricolons, emphatic full-forms, no jargon, avoid "cheap", ecology-lens, …) + native judgement lexis; corpus + analysis recoverable; drove the herring article's Conv-069 voice rebuild. Pairs with `DEC-069-2`.
+
 ## Conv 068
 
 ### DEC-068-5 — GSC request-indexing quota-push each sweep; skip zero-impact `/record` pages

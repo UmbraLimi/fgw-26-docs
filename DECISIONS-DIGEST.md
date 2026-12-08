@@ -2,9 +2,21 @@
 
 🔴 **Generated — do not edit.** A deterministic projection of `DECISIONS.md`: each entry's heading + its `Decision:` gist (tombstones = heading only). Regenerate with `.claude/scripts/gen-decisions-digest.sh`; `/r-end` refreshes it when `DECISIONS.md` changed. Load THIS file to scan for precedent, then open the cited `DEC-NNN-N` in `DECISIONS.md` for the full Decision/Rationale/Consequences.
 
-_As of 2026-12-06._
+_As of 2026-12-07._
 
 ---
+
+### DEC-069-3 — Content-draft workflow: shape in `.scratch`, prose-edit in-repo + viewable in dev
+
+A content piece is **shaped** in `.scratch` (free, uncommitted — outline/structure), but once **prose editing** begins the working document is the real file in the code repo (`fgw-26`), edited directly and **viewable in dev**. Parallel working copies in `fgw-26-docs/docs/content` are retired.
+
+### DEC-069-2 — Standing directive: hone Fraser's voice from his edits to CC prose
+
+On every operator reword of CC-authored prose, CC classifies the change **voice** ("I wouldn't say it that way") vs **context** (this piece's subject/argument) — the operator may annotate the reason, CC asks when unclear — and surfaces **only voice-class** changes as one-line `VOICE.md` candidates for operator ruling; confirmed ones accrete to the signatures / AI-tell lists. Further AI-free sample-gathering is opportunistic only. (CLAUDE.md References rule, active immediately.)
+
+### DEC-069-1 — Teach CC Fraser's voice from his AI-free prose; distil signatures + store the corpus
+
+Teach CC Fraser's authentic voice by reading a corpus of his **pre-AI prose** (8 pieces — 7 emails across business/personal/delicate/first-contact registers + 1 long-form public article), distilling the recurring patterns into a new `VOICE.md` "Fraser's writing signatures" section (+ a list of CC structural AI-tells to hunt + his native judgement lexis), and storing the corpus durably in git at `_cc/voice-samples.md` (working analysis `_cc/voice-extraction.md`). **Redaction policy:** third-party personal names → role placeholders, emails/logins redacted, credentials removed; company/product names kept (operator's call, own repo).
 
 ### DEC-068-5 — GSC request-indexing quota-push each sweep; skip zero-impact `/record` pages
 
