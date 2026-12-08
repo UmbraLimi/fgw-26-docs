@@ -278,12 +278,14 @@ library launch (gated on the first article — see `[CONTENT-LIBRARY]`).
 - Animals = strategy archetypes; businesses = case studies (one recognisable pattern each; Fraser = one whale among many).
 - Terminology climate (not weather); candor on r/K being dated = light touch. Title DEFERRED (slug `herring-or-whale` provisional, renameable while dark).
 - 🔴 Guardrail (hopper): keep ALL r/K-applied-to-humans material out (scientific racism). Image-via-AI-outlines would depart from COLOPHON (hopper).
-**Image — the 4-animal r→K row figure (departs from single-species colophon):** sourced PD engravings in `.scratch/` (viewed + PD-verified Conv 067), to crop to single figures + shared duotone:
-- herring — Bloch *Ichthyologie* pl.29 (c.1785–97, hand-col.) `rk-eng-herring-bloch-ichthyologie-pl29.jpg` (crop top fish)
-- rabbit — Buffon pl.XLIV "Le Riche" (*Lepus cuniculus*, hand-col.) `rk-eng-rabbit-iconographia-zoologica.jpg`
-- turtle — *Chelonia mydas*, Iconographia Zoologica (19thc, hand-col.) `rk-eng-seaturtle-iconographia-zoologica.jpg` (crop, drop inset)
-- whale — Lacépède pl.2 (1804, uncoloured) `rk-eng-whale-lacepede-1804-pl2-rightwhale.jpg` (crop bottom figure)
-- strategy caption under each cell; seahorse worked into §4; provenance → `provenance.json` when promoted.
+- **Subtitle (Conv 071, operator):** "An unusual angle on building software with AI" (deck under the title; de-hyped from his "A novel way…" — VOICE: no hype/rank). New optional `subtitle` blog field + deck render. BUILT + browser-verified.
+- **Cross-cutting pillars (Conv 071, operator — option B; DEC at /r-end, REUSABLE mechanism):** this piece has NO single home pillar. Header shows date only (single-pillar eyebrow suppressed when `relatedGuides` is set); a foot **"Related guides"** block lists each pillar it draws on as a **mini-card** (pillar-colour bar + label + guide title; whole card clickable; blurb dropped Conv 071 — operator, killed the redundant TRUSTING blurb) → its cornerstone guide. New optional `relatedGuides: Pillar[]` blog field; `writing/[slug].astro` renders the block (fallback = legacy single-pillar up-link). Article set to `[steering, trust, deciding]`; **add `planning` when that cornerstone ships** (co-gates launch). BUILT + browser-verified both reorderable in frontmatter.
+**Image — DESIGN SETTLED Conv 071 (operator; DEC at /r-end): a 4-teaser → click-to-modal lightbox, NOT a static foot-colophon or a composite row.** Supersedes the Conv-067 "4-animal row figure" plan.
+- **On page:** 4 **square detail tiles** (intriguing head/detail crops, uniform squares) in **r→K order (herring → rabbit → turtle → whale)** + a **"click to view full images"** prompt. This single strip IS the article's figure (no separate full-figure composite row; size-weighting retired — tiles are uniform).
+- **Modal (lightbox):** clicking opens that animal's **full plate in its natural aspect ratio** + the **provenance/credit** block (title · year · work · credit · source) that guides show at the foot — *moved into the modal*. New interactive element → the article page needs a lightbox (small self-contained JS); `writing/[slug].astro` has no foot-colophon today.
+- **Treatment division of labour (operator, Conv 071):** OPERATOR supplies hand-lassoed cut-outs; CC does duotone + facing + wiring only. Need from operator: the **square detail tile** AND a **clean full-figure plate** per animal (rabbit square received + duotoned Conv 071; herring/turtle/whale squares + all 4 full-figures outstanding).
+- **Sources (all PD-verified; URLs + species in `_cc/colophon-image-candidates.md`):** herring = Bloch *Ichthyologie* pl.29 (top fish); **rabbit = Schreber pl. CCXXXVI.A *Lepus cuniculus* (hand-col. engraving — chosen Conv 071 over the Buffon scene + Iconographia litho)**; turtle = *Chelonia mydas* Iconographia (drop inset); whale = Lacépède pl.2 (bottom figure).
+- **Build:** 4 `images` entries (one per animal, each with `provenance.json` + `square` + full-plate treatments); the article `image` field (card thumbnail) points at ONE of them — **which animal = OPEN** (lean herring, the title/r-end animal). seahorse worked into §4 prose (no image).
 **Checklist** (snapshot of process docs, Conv 067 — `GUIDE-CREATE` creation → `COLOPHON` image → `GUIDE-REVIEW` finalize):
 - [x] Create-1 Slot (article → Steering primary; + Trust + Planning)
 - [x] Create-2 Take (Conv 067)
@@ -291,7 +293,7 @@ library launch (gated on the first article — see `[CONTENT-LIBRARY]`).
 - [x] Create-4 First draft (Conv 067) + full Conv-069 voice/structure rebuild
 - [~] Create-5 Coordinate view — folded into the live in-repo/dev redline (Conv 069)
 - [~] Create-6 Operator-augmented revision underway (Conv 069, prose-edit phase) ← **NEXT**
-- [ ] Image (`COLOPHON`) crop 4 engravings + shared duotone, build r→K row figure, provenance.json, wire `image`
+- [~] Image (`COLOPHON`) — design settled + **lightbox SCAFFOLD BUILT & browser-verified Conv 071** (typecheck clean; modal opens/centres, full plate + provenance + Public-domain link, close via ×/Esc/backdrop). Built: `components/ArticleColophon.astro` (teaser row + native-`<dialog>` modal), blog-schema `colophon: reference("images")[]`, resolver + render in `writing/[slug].astro`, and the first `images` entry `lepus-cuniculus-schreber` (real rabbit square + PROVISIONAL full plate). Remaining: operator's 3 more squares + 4 full-figure cut-outs → 3 more `images` entries, swap the provisional rabbit full plate, extend the article `colophon:` list to 4 in r→K order, pick the card-thumbnail animal.
 - [ ] Review-1 Coordinate-view redline (whole-draft-first)
 - [ ] Review-2 "It" pass
 - [ ] Review-3 Anecdote check
@@ -304,7 +306,7 @@ library launch (gated on the first article — see `[CONTENT-LIBRARY]`).
 - [ ] Review-10 Pull quote
 - [ ] Review-11 Rendered read (browser)
 - [ ] Review-12 Em-dash sanity check
-- [ ] Review-13 Colophon selection + fitting (the row figure)
+- [ ] Review-13 Colophon selection + fitting (the 4 teasers + modal lightbox)
 - [ ] Review-14 Card + SEO/GEO snippet match
 - [ ] Review-15 Cross-linking (FAQ + the 3 pillar guides)
 - [ ] Review-16 Masking check (anecdotes not client-identifiable)

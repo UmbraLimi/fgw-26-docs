@@ -114,6 +114,11 @@ source page) and criterion 4 (view the real plate, never a title match) still ga
 
 ## Workflow notes
 
+- 🔴 **Log every PD image we find — used or not — in `_cc/colophon-image-candidates.md`** (operator, Conv 071).
+  Minimum per entry: **source URL + at least one species name** (one is enough for a multi-animal plate).
+  A plate rejected for one piece is often the right single colophon for a later one; the research is too
+  costly to lose. That file is the wide finds-net; this doc is the criteria; `provenance.json` is the
+  per-promoted-image record.
 - 🔴 **Candidate images the operator must see go in `.scratch/`** (the repo, named with provenance), never
   only the session temp dir (`DEC-047-4`). A **chosen** image is then promoted to
   `src/content/images/<id>/` + committed to be durable (`DEC-042-2`).
