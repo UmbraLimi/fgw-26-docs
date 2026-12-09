@@ -8,6 +8,33 @@ open the cited entry here. Full format: `reference/CONV-FORMAT.md`.
 
 ---
 
+## Conv 072
+
+### DEC-072-5 — Inline static totem portraits in the body; foot colophon kept (extends `DEC-071-3`)
+**Decision:** The four colophon square treatments are *also* shown **inline and static** (no click) beside each animal as it's introduced in "Four totems" (herring, whale, rabbit, tortoise); the clickable teaser→modal full-plate+provenance gallery of `DEC-071-3` stays unchanged at the foot. The inline squares are additive, and placed together in "Four totems" (not distributed through the piece).
+**Rationale:** static portraits beside each definition give reading rhythm where the animals are named, while the foot gallery keeps the full plates + provenance one click away. Alternatives that lost: distributing the four through the piece (option B); making the inline squares clickable too (duplicates the foot gallery); replacing the foot gallery with the inline set. Extends — does not supersede — `DEC-071-3` (the foot strip is no longer the *only* figure).
+**Consequences:** the four squares added as markdown relative-path images (Astro-optimised) at the totem paragraphs; `writing/[slug].astro` gains scoped CSS (floated ~6.5rem portraits; table + headings clear the floats). The `<!-- FIGURE row -->` placeholder is retired.
+
+### DEC-072-4 — Article card thumbnail = the herring square
+**Decision:** The herring-or-whale article's card `image` (Library/Home thumbnail) = the herring (`clupea-harengus-bloch`, square treatment).
+**Rationale:** the herring is the title's first animal and the r-end "many, mostly lost" hook — the piece's sharpest single image. Alternatives that lost: the whale; a herring+whale pair; a 2×2 grid of all four (too busy at ~112px, mismatches the two-animal title).
+**Consequences:** `image: clupea-harengus-bloch` in the article front-matter; the Library/Home card shows the herring square (dark until launch).
+
+### DEC-072-3 — Rabbit colophon full plate = operator's composed hand-coloured crop
+**Decision:** The rabbit colophon full plate = the operator's tightly-composed crop of the hand-coloured Schreber CCXXXVI.A copy (`colophon-duotone-v2.jpg`), replacing the Conv-071 CC-made provisional whole-plate.
+**Rationale:** the provisional whole-plate left the rabbit small amid empty paper + caption/plate-number; the composed crop fills the frame on its grassy base, matching the other animals. Resolves the "provisional pending cut-out" left open in `DEC-071-3`'s consequences. Alternatives that lost: keeping the whole uncoloured plate; CC cropping the sparse original.
+**Consequences:** `colophon-duotone-v2.jpg` installed (new filename to dodge the dev path-cache; old `colophon-duotone.jpg` removed); provenance updated. All four colophon animals now have real squares + full plates.
+
+### DEC-072-2 — "Committed-then-abandoned" totem = elephant tortoise; article prose turtle→tortoise
+**Decision:** That totem's image = the elephant / Galápagos giant tortoise (*Testudo elephantopus*, *The Royal Natural History* 1896, after G. Mützel), replacing the *Chelonia mydas* Iconographia sea-turtle; the article prose changes **turtle → tortoise** throughout (incl. "nesting beach" → "nesting ground").
+**Rationale:** the Iconographia sea turtle is a hand-coloured cut-out pasted on an album page — an unremovable pink paper cast + an obvious scalloped cut-out border. The elephant tortoise is a clean, high-res, isolated engraving facing right; its life history (buries a clutch then leaves — no parental care, checked against IFAW / the Environmental Literacy Council) fits "committed-then-abandoned" at least as well (few large eggs, then total abandonment). Alternatives that lost: Bell *Testudo angulata* litho (low-res ~549px); the 1792 Cylindraspis copperplate (low-res/crude); keeping a sea turtle; hunting on for a clean marine-turtle plate.
+**Consequences:** new `testudo-elephantopus-mutzel` images entry; article prose + table + comments now say "tortoise"; the finds-log records the rejection + also-rans.
+
+### DEC-072-1 — K-extreme whale totem = Anderson 1746 cachalot
+**Decision:** The whale's image = Johann Anderson's 1746 cachalot (sperm whale), replacing the Conv-067 Lacépède pl.2 right whale.
+**Rationale:** the usable Lacépède figure is a dark top-down ("vue par dessus") view with no visible eye — almost unrecognisable as a whale. The Anderson cachalot is instantly readable: an isolated copperplate figure with a clear eye, toothed jaw and blowhole. Alternatives that lost: Gosse 1848 sperm whale (a full seascape, not isolated); F. Cuvier 1839 (light/sketchy, page bleed-through); the tonal sperm+bottlenose chromolithograph (too photographic).
+**Consequences:** new `physeter-macrocephalus-anderson` images entry; the operator supplied high-res de-lettered cut-outs, CC flipped them to face right + duotoned; the whale is now a sperm whale across both the colophon and its inline portrait.
+
 ## Conv 071
 
 ### DEC-071-6 — Article TL;DR relocated to a closing "In Summary" section

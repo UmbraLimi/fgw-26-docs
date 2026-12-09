@@ -6,6 +6,26 @@ _As of 2026-12-08._
 
 ---
 
+### DEC-072-5 — Inline static totem portraits in the body; foot colophon kept (extends `DEC-071-3`)
+
+The four colophon square treatments are *also* shown **inline and static** (no click) beside each animal as it's introduced in "Four totems" (herring, whale, rabbit, tortoise); the clickable teaser→modal full-plate+provenance gallery of `DEC-071-3` stays unchanged at the foot. The inline squares are additive, and placed together in "Four totems" (not distributed through the piece).
+
+### DEC-072-4 — Article card thumbnail = the herring square
+
+The herring-or-whale article's card `image` (Library/Home thumbnail) = the herring (`clupea-harengus-bloch`, square treatment).
+
+### DEC-072-3 — Rabbit colophon full plate = operator's composed hand-coloured crop
+
+The rabbit colophon full plate = the operator's tightly-composed crop of the hand-coloured Schreber CCXXXVI.A copy (`colophon-duotone-v2.jpg`), replacing the Conv-071 CC-made provisional whole-plate.
+
+### DEC-072-2 — "Committed-then-abandoned" totem = elephant tortoise; article prose turtle→tortoise
+
+That totem's image = the elephant / Galápagos giant tortoise (*Testudo elephantopus*, *The Royal Natural History* 1896, after G. Mützel), replacing the *Chelonia mydas* Iconographia sea-turtle; the article prose changes **turtle → tortoise** throughout (incl. "nesting beach" → "nesting ground").
+
+### DEC-072-1 — K-extreme whale totem = Anderson 1746 cachalot
+
+The whale's image = Johann Anderson's 1746 cachalot (sperm whale), replacing the Conv-067 Lacépède pl.2 right whale.
+
 ### DEC-071-6 — Article TL;DR relocated to a closing "In Summary" section
 
 The herring article's top "In short" TL;DR blockquote moves to a closing `## In Summary` section, placed just before the whale-close/CTA so the CTA is the final beat. Reverses the Conv-069 top-of-page TL;DR placement.

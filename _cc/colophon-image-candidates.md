@@ -24,7 +24,7 @@ or common). A multi-animal plate needs only one of its species named to be finda
 - URL: https://commons.wikimedia.org/wiki/File:Ichthyologie;_ou,_Histoire_naturelle_des_poissons_(Plate_29)_(7064406615).jpg
 - License: Public domain (verified Conv 067). Local: `.scratch/rk-eng-herring-bloch-ichthyologie-pl29.jpg`. **Status: used** (crop top fish).
 
-### Turtle (K-intent, committed-then-abandoned) — USED
+### Turtle (sea turtle) — REJECTED Conv 072 (superseded by the Tortoise section below)
 - **Chelonia mydas** (green sea turtle) — single figure + a small "8.b" scute inset.
 - Iconographia Zoologica (Univ. Amsterdam), 19th c., hand-coloured. Print IZ11600221.
 - URL: https://commons.wikimedia.org/wiki/File:Chelonia_midas_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ11600221.tif

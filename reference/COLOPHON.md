@@ -137,6 +137,12 @@ source page) and criterion 4 (view the real plate, never a title match) still ga
   below-the-fold image isn't fixed by a plain Cmd+Shift+R (the deferred fetch still hits the cache). Bust
   it by **renaming the file** (new URL) or **"Empty Cache and Hard Reload"** (DevTools open → right-click
   the reload button). Production never hits this — built asset URLs are content-hashed.
+  🔴 **Conv 072 — it's worse than a browser cache: the dev `/_image` output is cached by SOURCE FILE PATH
+  server-side.** The stale bytes came back even via `curl` (bypassing Chrome entirely) and survived
+  clearing `node_modules/.astro` + `node_modules/.vite` + `.astro` AND a full `astro dev` restart. Only a
+  **rename** reliably fixed it (whale square → `square-head.png`; rabbit full plate → `colophon-duotone-v2.jpg`).
+  So: **for any in-place image swap, rename the file + update provenance `file`** — don't trust a reload or
+  a cache-clear. (Prod still safe — content-hashed.)
 - ✅ **Hand-coloured plates duotone cleanly (proven Conv 056 — Bloch pike, Deciding).** Criterion 2's
   hand-colour caveat is real but **not a bar**: `-colorspace Gray` desaturates the colour *before*
   `+level-colors` re-inks it, so a hand-coloured plate joins the uncoloured-line set as one duotone family
