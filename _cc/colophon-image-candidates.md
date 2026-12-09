@@ -28,14 +28,21 @@ or common). A multi-animal plate needs only one of its species named to be finda
 - **Chelonia mydas** (green sea turtle) — single figure + a small "8.b" scute inset.
 - Iconographia Zoologica (Univ. Amsterdam), 19th c., hand-coloured. Print IZ11600221.
 - URL: https://commons.wikimedia.org/wiki/File:Chelonia_midas_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ11600221.tif
-- License: Public domain (verified Conv 067). Local: `.scratch/rk-eng-seaturtle-iconographia-zoologica.jpg`. **Status: used** (drop inset).
+- License: Public domain (verified Conv 067). Local: `.scratch/rk-eng-seaturtle-iconographia-zoologica.jpg`. **Status: REJECTED Conv 072** — it's a hand-coloured cut-out pasted on an album page: pink paper cast (unremovable) + obvious scalloped cut-out border.
 
-### Whale (K extreme) — USED
-- **Eubalaena glacialis** (North Atlantic right whale; "Baleine Nordcaper") — plate of 3 views (top/under/jawbone).
-- Lacépède, *Histoire naturelle des cétacées* (1804), Plate 2 (uncoloured engraving).
-- URL: https://commons.wikimedia.org/wiki/File:Lac%C3%A9p%C3%A8de_-_Histoire_naturelle_des_c%C3%A9tac%C3%A9es_(1804)_pl._2.jpg
-- License: Public domain (verified Conv 067). Local: `.scratch/rk-eng-whale-lacepede-1804-pl2-rightwhale.jpg`. **Status: used** (crop bottom figure / Fig.1).
-- **Alternate — same work, Plate 5** (another cetacean view): https://commons.wikimedia.org/wiki/File:Lac%C3%A9p%C3%A8de_-_Histoire_naturelle_des_c%C3%A9tac%C3%A9es_(1804)_pl._5.jpg — Status: candidate.
+### Tortoise (committed-then-abandoned) — RESOLVED Conv 072: elephant / Galápagos giant tortoise (operator)
+- **Testudo elephantopus (Galápagos giant tortoise, "elephant tortoise")**, *The Royal Natural History* (London, 1893-96, ed. Lydekker), wood engraving after **G. Mützel**. Clean high-res plate (6000×3120), faces right, clear head/eye + the domed patterned carapace, on a grass/ground base.
+  - URL: https://commons.wikimedia.org/wiki/File:Engraving_of_an_Elephant-Tortoise.jpg
+  - License: Public domain (PD-US pre-1931; Mützel d. 1893; verified Conv 072). Local: `.scratch/turtle-candidates/elephant-full.jpg`.
+  - **Status: USED — chosen tortoise (operator, Conv 072).** CC-cropped (figure for the modal, dropping the caption; head+shell square), no flip (already right), house duotone. Life-history checked (IFAW / Environmental Literacy Council): giant tortoises bury a clutch and leave, no parental care — fits "committed-then-abandoned." **Article prose changed turtle→tortoise** (incl. "nesting beach"→"nesting ground") to match the land species.
+  - Also-rans considered Conv 072 (in `.scratch/turtle-candidates/`): Bell *Testudo angulata* (Sowerby/Lear litho — elegant but low-res ~549px); 1792 Cylindraspis copperplate (line-engraving match but low-res/crude).
+
+### Whale (K extreme) — RESOLVED: Anderson 1746 cachalot (operator, Conv 072)
+- **A — Physeter macrocephalus (sperm whale / cachalot)**, Johann Anderson, *Nachrichten von Island, Grönland und der Strasse Davis* (Hamburg, 1746), p. 224 — copperplate engraving, single isolated figure (classic blocky head, clear eye, toothed jaw, blowhole).
+  - URL: https://commons.wikimedia.org/wiki/File:Cachalot_-_Sperm_whale_-_Drawing_by_Johann_Anderson_1746.JPG
+  - License: Public domain (PD-old-100, author Johann Anderson d. 1743; + PD-US pre-1931; verified Conv 072). **Status: USED — chosen whale (operator, Conv 072).** Treatment: OPERATOR supplied high-res hand-lassoed cut-outs (full figure de-lettered with margins kept, + an 800px head square); CC flipped both to face right (matching the row) + house duotone + wiring only. (Supersedes CC's own first-pass crop from the 679×452 Commons file — that low-res caveat is resolved; the operator's scan is high-res.) Sources in `.scratch/whale-candidates/`.
+- **Rejected — Eubalaena glacialis (right whale; "Baleine Nordcaper")**, Lacépède, *Histoire naturelle des cétacées* (1804), Plate 2. Was the Conv-067 pick; **dropped Conv 072 — the usable figure (Fig.1, vue par dessus) is a dark top-down view with no eye, almost unrecognizable as a whale.** URL: https://commons.wikimedia.org/wiki/File:Lac%C3%A9p%C3%A8de_-_Histoire_naturelle_des_c%C3%A9tac%C3%A9es_(1804)_pl._2.jpg · Local: `.scratch/rk-eng-whale-lacepede-1804-pl2-rightwhale.jpg`.
+- **Also considered Conv 072 (rejected):** Gosse 1848 sperm whale (`c1`, dramatic but a full seascape, not an isolated figure); F. Cuvier 1839 sperm whale (`c2`, faces right but light/sketchy with page bleed-through); sperm+bottlenose chromolithograph (`c3`, tonal/"photographic" — same aesthetic clash as the rejected rabbit litho). All in `.scratch/whale-candidates/`.
 
 ### Rabbit (coloniser, r-leaning) — RESOLVED: Schreber A (operator, Conv 071)
 - **A — Schreber, *Die Säugthiere…*, Plate CCXXXVI.A — *Lepus cuniculus*** (European rabbit). Hand-coloured
